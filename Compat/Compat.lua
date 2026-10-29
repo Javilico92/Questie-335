@@ -525,6 +525,14 @@ QuestieCompat.C_DateAndTime = {
 	end
 }
 
+-- C_GossipInfo compatibility for WotLK 3.3.5a
+QuestieCompat.C_GossipInfo = QuestieCompat.C_GossipInfo or {}
+
+-- Return null so it's force fallback (this API is used into MoP Reputations)
+function QuestieCompat.C_GossipInfo.GetFriendshipReputation(factionId)
+    return nil
+end
+
 -- Returns the server's Unix time.
 -- https://wowpedia.fandom.com/wiki/API_GetServerTime
 function QuestieCompat.GetServerTime()
@@ -2006,3 +2014,75 @@ function QuestieCompat:ADDON_LOADED(event, addon)
         MBF:fillDropdowns()
     end
 end
+
+local locale = GetLocale()
+
+local fontFlags = {
+    enUS = {
+        NONE = "None",
+        OUTLINE = "Outline",
+        MONOCHROME = "Monochrome",
+    },
+
+    enGB = {
+        NONE = "None",
+        OUTLINE = "Outline",
+        MONOCHROME = "Monochrome",
+    },
+
+    deDE = {
+        NONE = "Keine",
+        OUTLINE = "Kontur",
+        MONOCHROME = "Monochrom",
+    },
+
+    esES = {
+        NONE = "Ninguno",
+        OUTLINE = "Contorno",
+        MONOCHROME = "Monocromo",
+    },
+
+    esMX = {
+        NONE = "Ninguno",
+        OUTLINE = "Contorno",
+        MONOCHROME = "Monocromo",
+    },
+
+    frFR = {
+        NONE = "Aucun",
+        OUTLINE = "Contour",
+        MONOCHROME = "Monochrome",
+    },
+
+    ruRU = {
+        NONE = "Нет",
+        OUTLINE = "Контур",
+        MONOCHROME = "Монохромный",
+    },
+
+    koKR = {
+        NONE = "없음",
+        OUTLINE = "외곽선",
+        MONOCHROME = "단색",
+    },
+
+    zhCN = {
+        NONE = "无",
+        OUTLINE = "轮廓",
+        MONOCHROME = "单色",
+    },
+
+    zhTW = {
+        NONE = "無",
+        OUTLINE = "外框",
+        MONOCHROME = "單色",
+    },
+}
+
+local current = fontFlags[locale] or fontFlags.enUS
+
+QuestieCompat.LocalizedFontFlags = {
+    NONE = current.NONE,
+    OUTLINE = current.OUTLINE,
+    MONOCHROME = current.MONOCHROME,
+}

@@ -772,7 +772,7 @@ function MopObjectFixes.Load()
             [objectKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{42.31,92.81}}},
             [objectKeys.zoneID] = zoneIDs.THE_JADE_FOREST,
         },
-        [215689] = {
+        [215689] = { -- Rappelling Rope
             [objectKeys.name] = "Rappelling Rope",
             [objectKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{31.51,11.1},{31.43,10.69},{31.35,10.42}}},
             [objectKeys.zoneID] = zoneIDs.THE_JADE_FOREST,
@@ -792,15 +792,138 @@ function MopObjectFixes.Load()
         [216106] = { -- Mailbox
             [objectKeys.factionID] = 1735, -- horde only
         },
-        [216427] = {
+        [216160] = { -- Chunk of Stone
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{77.1,20.4},{77.3,18.3},{77.4,17.2},{77.4,19.1},{77.4,20.5},{77.5,20.5},{77.9,19.1},{78,18},{78.2,16.9},{78.4,19.9},{78.5,17.9},{78.5,18.6},{78.5,19.9},{79.1,17}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216162] = { -- Mound of Dirt
+            [objectKeys.name] = "Mound of Dirt",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{13.87,41.34}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [objectKeys.questStarts] = nil,
+            [objectKeys.questEnds] = {32162,32165},
+        },
+        [216163] = { -- Mound of Dirt
+            [objectKeys.name] = "Mound of Dirt",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{56.3,42.05}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [objectKeys.questStarts] = nil,
+            [objectKeys.questEnds] = {32163,32166},
+        },
+        [216231] = { -- Powder Magazine
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{12.33,75.58}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216232] = { -- Powder Magazine
+            [objectKeys.name] = "Powder Magazine",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{15.1,76.65},{15.09,76.65},{15.09,76.63},{15.09,76.64},{15.1,76.63},{15.1,76.61},{15.11,76.62},{15.12,76.62},{15.11,76.6},{15.11,76.57},{15.1,76.59},{15.09,76.61},{15.07,76.62},{15.07,76.64},{15.06,76.67}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216274] = { -- Signal Fire
+            [objectKeys.name] = "Signal Fire",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{8.44,63.98}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [objectKeys.questStarts] = nil,
+            [objectKeys.questEnds] = {32108},
+        },
+        [216347] = { -- Divine Bell
+            [objectKeys.name] = "Divine Bell",
+            [objectKeys.spawns] = {[zoneIDs.DARNASSUS] = {{39.81,39.75}}},
+            [objectKeys.zoneID] = zoneIDs.DARNASSUS,
+        },
+        [216360] = { -- Untamed Amber
+            [objectKeys.spawns] = {[zoneIDs.DREAD_WASTES] = {{65.68,71.66}}},
+            [objectKeys.zoneID] = zoneIDs.DREAD_WASTES,
+        },
+        [216362] = { -- A Keg of Metal Brew
+            [objectKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{33.74,34.44}}},
+            [objectKeys.zoneID] = zoneIDs.THE_JADE_FOREST,
+        },
+        [216420] = { -- Portal to The Purple Parlor
+            [objectKeys.name] = "Portal to The Purple Parlor",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.19,33.56}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216421] = { -- Mallet Head
+            [objectKeys.name] = "Mallet Head",
+            [objectKeys.spawns] = {[zoneIDs.VALLEY_OF_THE_FOUR_WINDS] = {{24.98,28.06}}},
+            [objectKeys.zoneID] = zoneIDs.VALLEY_OF_THE_FOUR_WINDS,
+        },
+        [216427] = { -- Hammer of Fellowship
             [objectKeys.name] = "Hammer of Fellowship",
             [objectKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{33.4,34.3}}},
             [objectKeys.zoneID] = zoneIDs.THE_JADE_FOREST,
         },
-        [216625] = {
+        [216452] = { -- Treasure Chest
+            [objectKeys.name] = "Treasure Chest",
+            [objectKeys.zoneID] = 0,
+            [objectKeys.spawns] = nil,
+            [objectKeys.questStarts] = nil,
+            [objectKeys.questEnds] = {32340},
+        },
+        [216625] = { -- Memory Wine
             [objectKeys.name] = "Memory Wine",
             [objectKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{60.5,55.4}}},
             [objectKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [216643] = { -- Mogu Statue
+            [objectKeys.name] = "Mogu Statue",
+            [objectKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.08,84.56},{58.22,84.94},{58.35,84.05}}},
+            [objectKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [216664] = { -- Weathered Journal
+            [objectKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.26,84.21}}},
+            [objectKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [216678] = { -- Divine Bell
+            [objectKeys.name] = "Divine Bell",
+            [objectKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{61.71,20.75}}},
+            [objectKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [216710] = { -- Sunreaver Portal: Darnassus
+            [objectKeys.name] = "Sunreaver Portal: Darnassus",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{9.78,53.3}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216720] = { -- Portal to Dalaran
+            [objectKeys.name] = "Portal to Dalaran",
+            [objectKeys.spawns] = {[zoneIDs.TELDRASSIL] = {{39.98,50.6}}},
+            [objectKeys.zoneID] = zoneIDs.TELDRASSIL,
+        },
+        [216721] = { -- Divine Bell
+            [objectKeys.name] = "Divine Bell",
+            [objectKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.95,31.8}}},
+            [objectKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [216743] = { -- Goblin Explosives Crate
+            [objectKeys.name] = "Goblin Explosives Crate",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{25.47,59.41}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216744] = { -- Goblin Explosives Crate
+            [objectKeys.name] = "Goblin Explosives Crate",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{23.91,54.62}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216745] = { -- Goblin Explosives Crate
+            [objectKeys.name] = "Goblin Explosives Crate",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{15.27,58.98}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [216837] = { -- Wrathion's Jewel Chest
+            [objectKeys.spawns] = {[zoneIDs.THE_VEILED_STAIR] = {{54.99,72.65}}},
+            [objectKeys.zoneID] = zoneIDs.THE_VEILED_STAIR,
+        },
+        [216885] = { -- Mailbox
+            [objectKeys.name] = "Mailbox",
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{86.72,30.65}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [objectKeys.factionID] = 1732, -- alliance only
+        },
+        [216886] = { -- Mailbox
+            [objectKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{88.67,34.48}}},
+            [objectKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [objectKeys.factionID] = 1732, -- alliance only
         },
         [218229] = { -- Mailbox
             [objectKeys.spawns] = {[zoneIDs.SHRINE_OF_TWO_MOONS] = {{49.54,83.26}}},
@@ -872,11 +995,6 @@ function MopObjectFixes.Load()
             [objectKeys.name] = "Golden Falls",
             [objectKeys.spawns] = {[zoneIDs.VALLEY_OF_THE_FOUR_WINDS] = {{56.71,21.87}}},
             [objectKeys.zoneID] = zoneIDs.VALLEY_OF_THE_FOUR_WINDS,
-        },
-        [440009] = {
-            [objectKeys.name] = "Deeprun Tram Entrance",
-            [objectKeys.spawns] = {[zoneIDs.STORMWIND_CITY] = {{69.49, 31.2}}},
-            [objectKeys.zoneID] = zoneIDs.STORMWIND_CITY,
         },
     }
 end

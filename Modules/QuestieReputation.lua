@@ -11,6 +11,7 @@ local Expansions = QuestieLoader:ImportModule("Expansions")
 
 --- COMPATIBILITY ---
 local GetFactionInfo = QuestieCompat.GetFactionInfo
+local C_GossipInfo = QuestieCompat.C_GossipInfo
 
 local playerReputations = {}
 
@@ -179,6 +180,9 @@ local reputationRewards = {
     [28] = 50,
     [29] = 2850,
     [30] = 130,
+    [31] = 200,
+    [32] = 450,
+    [33] = 100,
 }
 
 ---@param questId QuestId

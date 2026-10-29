@@ -876,16 +876,16 @@ function QuestieQuestBlacklist:Load()
 
         -- Classic Phase 6 Invasion quests
         -- Investigate the Scourge of X
-        [9260] = (not Questie.IsSoD),
-        [9261] = (not Questie.IsSoD),
-        [9262] = (not Questie.IsSoD),
-        [9263] = (not Questie.IsSoD),
-        [9264] = (not Questie.IsSoD),
-        [9265] = (not Questie.IsSoD),
+        [9260] = not(Questie.IsSoD or Questie.IsAnniversary),
+        [9261] = not(Questie.IsSoD or Questie.IsAnniversary),
+        [9262] = not(Questie.IsSoD or Questie.IsAnniversary),
+        [9263] = not(Questie.IsSoD or Questie.IsAnniversary),
+        [9264] = not(Questie.IsSoD or Questie.IsAnniversary),
+        [9265] = not(Questie.IsSoD or Questie.IsAnniversary),
         --
-        [9085] = true,
-        [9153] = true,
-        [9154] = (not Questie.IsSoD),
+        [9085] = (not Questie.IsAnniversary),
+        [9153] = (not Questie.IsAnniversary),
+        [9154] = not(Questie.IsSoD or Questie.IsAnniversary),
         --
 
         ----- TBC -------------- TBC quests --------------- TBC -----
@@ -3147,9 +3147,7 @@ function QuestieQuestBlacklist:Load()
         [2950] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [2954] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [2962] = Expansions.Current >= Expansions.Cata, -- Removed with cata
-        [2963] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [2964] = Expansions.Current >= Expansions.Cata, -- Removed with cata
-        [2965] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [2966] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [2967] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [2968] = Expansions.Current >= Expansions.Cata, -- Removed with cata
@@ -3919,7 +3917,7 @@ function QuestieQuestBlacklist:Load()
         [5671] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [5672] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [5673] = Expansions.Current >= Expansions.Cata, -- Removed with cata
-        [5674] = Expansions.Current >= Expansions.Cata, -- Removed with cata
+        [5674] = true, -- I have not found evidence that this quest actually exists in the game. I checked Laurna Morninglight and Astarii Starseeker and they did not give the quest.
         [5675] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [5676] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [5677] = Expansions.Current >= Expansions.Cata, -- Removed with cata
@@ -5035,6 +5033,7 @@ function QuestieQuestBlacklist:Load()
         [9757] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [9763] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [9764] = Expansions.Current >= Expansions.Cata, -- Removed with cata
+        [9766] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [9876] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [9880] = Expansions.Current >= Expansions.Cata, -- Removed with cata
         [9881] = Expansions.Current >= Expansions.Cata, -- Removed with cata
@@ -5845,7 +5844,6 @@ function QuestieQuestBlacklist:Load()
         [29597] = true, -- Not in the game
         [29601] = Expansions.Current >= Expansions.Cata, -- Not in the game
         [29648] = true, -- Not in the game
-        [29659] = Expansions.Current >= Expansions.Cata, -- Not in the game
         [29671] = Expansions.Current >= Expansions.Cata, -- Not in the game
         [29672] = Expansions.Current >= Expansions.Cata, -- Not in the game
         [29673] = Expansions.Current >= Expansions.Cata, -- Not in the game
@@ -5985,15 +5983,21 @@ function QuestieQuestBlacklist:Load()
         [31867] = true, -- Not in the game
         [31868] = true, -- Not in the game
         [31869] = true, -- Not in the game
+        [31939] = true, -- Not in the game
         [31968] = true, -- Not in the game
         [32010] = true, -- Not in the game
         [32011] = true, -- Not in the game
+        [32129] = true, -- Not in the game
+        [32173] = true, -- Not in the game
+        [32174] = true, -- Not in the game
         [32189] = true, -- Not in the game
         [32198] = true, -- Not in the game
+        [32364] = true, -- Not in the game
         [32396] = true, -- Not in the game
         [32666] = true, -- Hidden quest
         [32890] = true, -- Not in the game
         [32891] = true, -- Not in the game
+        [33019] = true, -- Not in the game
         [65593] = Expansions.Current >= Expansions.Cata, -- Not in the game
         [65597] = Expansions.Current >= Expansions.Cata, -- Not in the game
         [65601] = Expansions.Current >= Expansions.Cata, -- Not in the game
@@ -6422,7 +6426,6 @@ function QuestieQuestBlacklist:Load()
         [31893] = true, -- Battle Pet Trainers: Kalimdor
         [31940] = true, -- Battle Pet Trainers: Pandaria
         [31990] = true, -- Audrey Burnhep
-        [31489] = true, -- Stranger in a Strange Land (Rogue only version of 31488. For those who know Wrathion already from the Fangs quest chain)
         [31554] = true, -- On The Mend (duplicate of 31553)
         [31979] = true, -- The Returning Champion (invalid version of 31975, 31976)
         [32442] = true, -- Deprecated - Reuse Me! (invalid version of 32428)

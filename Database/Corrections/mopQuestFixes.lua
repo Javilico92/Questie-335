@@ -84,6 +84,7 @@ QuestieCorrections.itemObjectiveFirst[29749] = true
 QuestieCorrections.objectObjectiveFirst[30325] = true
 QuestieCorrections.killCreditObjectiveFirst[30457] = true
 QuestieCorrections.killCreditObjectiveFirst[30466] = true
+QuestieCorrections.killCreditObjectiveFirst[30527] = true
 QuestieCorrections.itemObjectiveFirst[30607] = true
 QuestieCorrections.itemObjectiveFirst[30800] = true
 QuestieCorrections.objectObjectiveFirst[30932] = true
@@ -104,9 +105,13 @@ QuestieCorrections.spellObjectiveFirst[31474] = true
 QuestieCorrections.spellObjectiveFirst[31476] = true
 QuestieCorrections.spellObjectiveFirst[31477] = true
 QuestieCorrections.spellObjectiveFirst[31480] = true
-QuestieCorrections.objectObjectiveFirst[32380] = true
+QuestieCorrections.killCreditObjectiveFirst[31945] = true
+QuestieCorrections.killCreditObjectiveFirst[31946] = true
+QuestieCorrections.killCreditObjectiveFirst[31947] = true
+QuestieCorrections.killCreditObjectiveFirst[31949] = true
 QuestieCorrections.killCreditObjectiveFirst[32247] = true
 QuestieCorrections.killCreditObjectiveFirst[32250] = true
+QuestieCorrections.objectObjectiveFirst[32333] = true
 
 function MopQuestFixes.Load()
     local questKeys = QuestieDB.questKeys
@@ -1903,38 +1908,47 @@ function MopQuestFixes.Load()
         },
         [30134] = { -- Wild Things
             [questKeys.breadcrumbs] = {31373,31375},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,7}},
         },
         [30135] = { -- Beating the Odds
             [questKeys.nextQuestInChain] = 30136,
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,8}},
         },
         [30136] = { -- Empty Nests
             [questKeys.preQuestSingle] = {30134},
             [questKeys.objectives] = {nil,nil,nil,nil,{{{58243,58244,58220},58244,nil,Questie.ICON_TYPE_INTERACT}}},
             [questKeys.extraObjectives] = {{{[zoneIDs.THE_JADE_FOREST] = {{63.33,31.46},{63.87,30.06},{64.28,29.03},{64.87,26.46},{65.32,26.38},{64.9,28.9},{65.15,30.07},{65.62,30.2},{65.68,30.67},{65.78,31.25}}}, Questie.ICON_TYPE_EVENT, l10n("Return the hatchlings to the nests")}},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,8}},
         },
         [30137] = { -- Egg Collection
             [questKeys.preQuestSingle] = {30134},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,8}},
         },
         [30138] = { -- Choosing the One
             [questKeys.preQuestGroup] = {30135,30136,30137},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,7}},
         },
         [30139] = { -- The Rider's Journey
             [questKeys.preQuestSingle] = {30138},
             [questKeys.exclusiveTo] = {30140,30141},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,7}},
         },
         [30140] = { -- The Rider's Journey
             [questKeys.startedBy] = {},
             [questKeys.preQuestSingle] = {30138},
             [questKeys.exclusiveTo] = {30139,30141},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,7}},
         },
         [30141] = { -- The Rider's Journey
             [questKeys.startedBy] = {},
             [questKeys.preQuestSingle] = {30138},
             [questKeys.exclusiveTo] = {30139,30140},
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,7}},
         },
         [30142] = { -- It's A...
             [questKeys.preQuestSingle] = {30139,30140,30141},
             [questKeys.nextQuestInChain] = 30143,
+            [questKeys.reputationReward] = {{factionIDs.ORDER_OF_THE_CLOUD_SERPENT,14}},
         },
         [30143] = { -- They Grow Like Weeds
             [questKeys.preQuestSingle] = {30142},
@@ -2729,7 +2743,7 @@ function MopQuestFixes.Load()
             [questKeys.preQuestSingle] = {30638},
             [questKeys.exclusiveTo] = {30312,31755},
             [questKeys.objectives] = {{{59231,nil,Questie.ICON_TYPE_INTERACT}}},
-            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_OBJECT,l10n("Phase into the spirit void"),0,{{"monster",59219}}}},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_OBJECT,l10n("Phase into the Spirit Void"),0,{{"monster",59219}}}},
             [questKeys.requiredSpell] = 115913,
         },
         [30321] = { -- Weed War II
@@ -2779,6 +2793,7 @@ function MopQuestFixes.Load()
         [30330] = { -- The Truffle Shuffle
             [questKeys.preQuestSingle] = {31279},
             [questKeys.exclusiveTo] = {30328,30329,30331,30332},
+            [questKeys.objectives] = {{{59168,nil,Questie.ICON_TYPE_EVENT}},nil,{{79833}}},
         },
         [30331] = { -- The Mile-High Grub
             [questKeys.preQuestSingle] = {31279},
@@ -3216,6 +3231,18 @@ function MopQuestFixes.Load()
         [30445] = { -- The Waters of Youth
             [questKeys.objectives] = {{{58970,nil,Questie.ICON_TYPE_EVENT}}},
         },
+        [30449] = { -- Darkmoon Crane Deck
+            [questKeys.startedBy] = {nil,nil,{79325}},
+        },
+        [30450] = { -- Darkmoon Ox Deck
+            [questKeys.startedBy] = {nil,nil,{79324}},
+        },
+        [30451] = { -- Darkmoon Serpent Deck
+            [questKeys.startedBy] = {nil,nil,{79326}},
+        },
+        [30452] = { -- Darkmoon Tiger Deck
+            [questKeys.startedBy] = {nil,nil,{79323}},
+        },
         [30457] = { -- Call Out Their Leader
             [questKeys.preQuestSingle] = {},
         },
@@ -3281,6 +3308,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSourceItems] = {80234,80235},
             [questKeys.questFlags] = questFlags.DAILY,
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,4},{factionIDs.JOGU_THE_DRUNK,10}},
+            [questKeys.objectives] = {nil,nil,{{80236,nil,Questie.ICON_TYPE_TALK}}},
         },
         [30479] = { -- A Gift For Gina
             [questKeys.preQuestSingle] = {30257},
@@ -3452,7 +3480,7 @@ function MopQuestFixes.Load()
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,7}},
         },
         [30527] = { -- Haohan's Vote IV: Melons For Felons
-            [questKeys.objectives] = {{{58563,nil,Questie.ICON_TYPE_INTERACT},{66129,nil,Questie.ICON_TYPE_INTERACT}},nil,{{74848}}},
+            [questKeys.objectives] = {nil,nil,{{74848}},nil,{{{66123,66128,66129},66129,nil,Questie.ICON_TYPE_INTERACT},{{58563},58563,nil,Questie.ICON_TYPE_INTERACT}}},
             [questKeys.preQuestSingle] = {30525},
             [questKeys.requiredSourceItems] = {89329},
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,12}},
@@ -4271,6 +4299,7 @@ function MopQuestFixes.Load()
         },
         [30926] = { -- The Terrible Truth
             [questKeys.preQuestSingle] = {30925},
+            [questKeys.objectives] = {{{62562,nil,Questie.ICON_TYPE_EVENT},{62534,nil,Questie.ICON_TYPE_EVENT},{62307}}},
         },
         [30927] = { -- Give Them Peace
             [questKeys.preQuestSingle] = {30925},
@@ -4378,7 +4407,7 @@ function MopQuestFixes.Load()
             [questKeys.preQuestSingle] = {30976},
         },
         [30978] = { -- Hostile Skies
-            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_MOUNT_UP,l10n("Get in the cannon"),0,{{"monster",62747}}}},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_MOUNT_UP,l10n("Use the cannon"),0,{{"monster",62747}}}},
         },
         [30981] = { -- Taoshi and Korvexxis
             [questKeys.preQuestSingle] = {31065},
@@ -4499,7 +4528,7 @@ function MopQuestFixes.Load()
             [questKeys.reputationReward] = {{factionIDs.THE_LOREWALKERS,28}},
         },
         [31016] = { -- The Lorewalkers
-            [questKeys.preQuestSingle] = {31003}, -- not entirely sure. could be 31001+31002 instead OR 30259 OR Tillers halfway honored
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.breadcrumbForQuestId] = 31015,
             [questKeys.exclusiveTo] = {31367,31368},
         },
@@ -4526,7 +4555,7 @@ function MopQuestFixes.Load()
             [questKeys.preQuestGroup] = {31020,31021},
         },
         [31024] = { -- Kunchong Treats
-            [questKeys.preQuestGroup] = {31092,31359,31398},
+            [questKeys.preQuestGroup] = {31092,31359},
             [questKeys.exclusiveTo] = {31238,31494,31506}, -- exclusivity for honored The Klaxxi
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
         },
@@ -4809,7 +4838,7 @@ function MopQuestFixes.Load()
         [31117] = { -- Uruk!
             [questKeys.exclusiveTo] = {31120},
             [questKeys.questFlags] = questFlags.DAILY,
-            [questKeys.preQuestGroup] = {31113,31114,31116,31119},
+            [questKeys.preQuestGroup] = {31114,31116}, -- 31116 was last before being offered 31117. turn in 31116 1st next time
         },
         [31118] = { -- The Deadtalker Cipher
             [questKeys.exclusiveTo] = {31116},
@@ -4859,7 +4888,7 @@ function MopQuestFixes.Load()
             [questKeys.finishedBy] = {{63217}},
         },
         [31133] = { -- Kor'thik Aggression
-            [questKeys.preQuestGroup] = {31069,31070},
+            [questKeys.preQuestSingle] = {31070},
         },
         [31134] = { -- If These Stones Could Speak
             [questKeys.objectives] = {nil,{{212926},{212925},{212924}}},
@@ -5105,7 +5134,7 @@ function MopQuestFixes.Load()
         },
         [31207] = { -- The Arena of Annihilation
             [questKeys.preQuestSingle] = {31511,31512},
-            [questKeys.objectives] = {nil,nil,nil,nil,{{{64280,64281},64280}}},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{64280,64281,63316},64280}}},
         },
         [31208] = { -- Venomous Intent
             [questKeys.preQuestSingle] = {31018},
@@ -5195,7 +5224,7 @@ function MopQuestFixes.Load()
             [questKeys.questFlags] = questFlags.DAILY,
         },
         [31238] = { -- Brain Food
-            [questKeys.preQuestGroup] = {31092,31359,31398},
+            [questKeys.preQuestGroup] = {31092,31359},
             [questKeys.exclusiveTo] = {31024,31494,31506}, -- exclusivity for honored The Klaxxi
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
         },
@@ -5314,7 +5343,7 @@ function MopQuestFixes.Load()
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
         },
         [31268] = { -- A Little Brain Work
-            [questKeys.preQuestGroup] = {31092,31359,31398},
+            [questKeys.preQuestGroup] = {31092,31359},
             [questKeys.questFlags] = questFlags.DAILY,
             [questKeys.exclusiveTo] = {31235,31487,31505}, -- exclusivity for honored The Klaxxi
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
@@ -5449,6 +5478,7 @@ function MopQuestFixes.Load()
         },
         [31320] = { -- Buy A Fish A Drink?
             [questKeys.requiredMinRep] = {1273,8400}, -- Aquaintance level with Jogu
+            [questKeys.reputationReward] = {{factionIDs.JOGU,8}},
         },
         [31321] = { -- Buy A Fish A Round?
             [questKeys.requiredMinRep] = {1273,16800}, -- Buddy level with Jogu
@@ -5529,39 +5559,43 @@ function MopQuestFixes.Load()
             [questKeys.objectives] = {nil,{{211129}}},
         },
         [31367] = { -- The Lorewalkers
-            [questKeys.preQuestSingle] = {31003}, -- not entirely sure. could be 31001+31002 instead OR 30259 OR Tillers halfway honored
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.breadcrumbForQuestId] = 31015,
             [questKeys.exclusiveTo] = {31016,31368},
             [questKeys.objectives] = {{{65716,nil,Questie.ICON_TYPE_TALK}}},
             [questKeys.reputationReward] = {{factionIDs.THE_LOREWALKERS,27}},
         },
         [31368] = { -- The Lorewalkers
-            [questKeys.preQuestSingle] = {31003}, -- not entirely sure. could be 31001+31002 instead OR 30259 OR Tillers halfway honored
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.breadcrumbForQuestId] = 31015,
             [questKeys.exclusiveTo] = {31016,31367},
             [questKeys.objectives] = {{{65716,nil,Questie.ICON_TYPE_TALK}}},
             [questKeys.reputationReward] = {{factionIDs.THE_LOREWALKERS,27}},
         },
         [31369] = { -- The Anglers
-            [questKeys.preQuestGroup] = {30635,30636,30637},
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.requiredSkill] = {profKeys.FISHING,1},
+            [questKeys.exclusiveTo] = {31371},
         },
         [31370] = { -- The Anglers
-            [questKeys.preQuestGroup] = {30635,30636,30637},
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.requiredSkill] = {profKeys.FISHING,1},
+            [questKeys.exclusiveTo] = {31371},
         },
         [31372] = { -- The Tillers
+            [questKeys.preQuestGroup] = {31001,30637}, -- double check if it actually needs 31001
             [questKeys.breadcrumbForQuestId] = 30252,
         },
         [31373] = { -- The Order of the Cloud Serpent
-            [questKeys.preQuestGroup] = {31007,31010,31660}, -- not entirely sure, could be 31006 instead, probably klaxxi friendly too
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.breadcrumbForQuestId] = 30134,
         },
         [31374] = { -- The Tillers
+            [questKeys.preQuestGroup] = {31001,30637}, -- double check if it actually needs 31001
             [questKeys.breadcrumbForQuestId] = 30252,
         },
         [31375] = { -- The Order of the Cloud Serpent
-            [questKeys.preQuestGroup] = {31007,31010,31660}, -- not entirely sure, could be 31006 instead, probably klaxxi friendly too
+            [questKeys.preQuestGroup] = {31001,30637}, -- 100% 31001,30637 if another quest is needed, add to this one
             [questKeys.breadcrumbForQuestId] = 30134,
         },
         [31376] = { -- Attack At The Temple of the Jade Serpent
@@ -5656,10 +5690,12 @@ function MopQuestFixes.Load()
         [31451] = { -- The Missing Merchant [Horde]
             [questKeys.preQuestGroup] = {30655,30656,30661},
             [questKeys.breadcrumbForQuestId] = 30467,
+            [questKeys.nextQuestInChain] = 30467,
         },
         [31452] = { -- The Missing Merchant [Alliance]
             [questKeys.preQuestGroup] = {30650,30651,30660},
             [questKeys.breadcrumbForQuestId] = 30467,
+            [questKeys.nextQuestInChain] = 30467,
         },
         [31453] = { -- The Shado-Pan [Horde]
             [questKeys.preQuestGroup] = {30655,30656,30661},
@@ -5740,7 +5776,7 @@ function MopQuestFixes.Load()
         },
         [31483] = { -- Incoming...
             [questKeys.startedBy] = {{64616,64822}},
-            [questKeys.preQuestSingle] = {31482},
+            [questKeys.preQuestSingle] = {31482}, -- need to see when it stop being offered if you don't take it
             [questKeys.objectives] = {{{64681,nil,Questie.ICON_TYPE_EVENT},{64822,nil,Questie.ICON_TYPE_EVENT}}},
         },
         [31486] = { -- Everything I Know About Cooking
@@ -5748,7 +5784,7 @@ function MopQuestFixes.Load()
             [questKeys.exclusiveTo] = {31279},
         },
         [31487] = { -- Sonic Disruption
-            [questKeys.preQuestGroup] = {31092,31359,31398},
+            [questKeys.preQuestGroup] = {31092,31359},
             [questKeys.questFlags] = questFlags.DAILY,
             [questKeys.exclusiveTo] = {31235,31268,31505}, -- exclusivity for honored The Klaxxi
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
@@ -5756,9 +5792,13 @@ function MopQuestFixes.Load()
         [31488] = { -- Stranger in a Strange Land
             [questKeys.startedBy] = {{62871,63218,64047,64144,64457,65908,66225,66409,66415}},
             [questKeys.breadcrumbForQuestId] = 31454,
+            [questKeys.exclusiveTo] = {30118,31489},
         },
         [31489] = { -- Stranger in a Strange Land
+            [questKeys.preQuestSingle] = {30118},
             [questKeys.breadcrumbForQuestId] = 31454,
+            [questKeys.exclusiveTo] = {31488},
+            [questKeys.requiredClasses] = classIDs.ROGUE,
         },
         [31490] = { -- Rank and File
             [questKeys.objectives] = {nil,nil,nil,nil,{{{58632,58676,58683,58684,58685,58756,58898,58998,59150,59175,59191,59240,59241,59293,59303,59372,59373},58632}}},
@@ -5772,7 +5812,7 @@ function MopQuestFixes.Load()
         },
         [31494] = { -- Free From Her Clutches
             [questKeys.objectives] ={nil,{{214292}}},
-            [questKeys.preQuestGroup] = {31092,31359,31398},
+            [questKeys.preQuestGroup] = {31092,31359},
             [questKeys.exclusiveTo] = {31024,31238,31506}, -- exclusivity for honored The Klaxxi
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
         },
@@ -5809,7 +5849,7 @@ function MopQuestFixes.Load()
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
         },
         [31506] = { -- Shackles of Manipulation
-            [questKeys.preQuestGroup] = {31092,31359,31398},
+            [questKeys.preQuestGroup] = {31092,31359},
             [questKeys.exclusiveTo] = {31024,31238,31494}, -- exclusivity for honored The Klaxxi
             [questKeys.reputationReward] = {{factionIDs.THE_KLAXXI,30}},
         },
@@ -6620,7 +6660,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSpell] = 119467,
         },
         [31808] = { -- Rampage Against the Machine
-            [questKeys.preQuestGroup] = {31092,31359,31398,31238}, -- 31024 31238 31494 31506 exclusives
+            [questKeys.preQuestGroup] = {31092,31359,31238}, -- 31024 31238 31494 31506 exclusives
             [questKeys.questFlags] = questFlags.DAILY,
             [questKeys.requiredMinRep] = {factionIDs.THE_KLAXXI,21000},
             [questKeys.exclusiveTo] = {31216},
@@ -7027,6 +7067,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31897,31915},
             [questKeys.objectives] = {{{66550,nil,Questie.ICON_TYPE_PET_BATTLE},{66551,nil,Questie.ICON_TYPE_PET_BATTLE},{66552,nil,Questie.ICON_TYPE_PET_BATTLE},{66553,nil,Questie.ICON_TYPE_PET_BATTLE}}},
+            [questKeys.nextQuestInChain] = 0,
         },
         [31920] = { -- Grand Master Antari
             [questKeys.requiredSpell] = 119467,
@@ -7036,6 +7077,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31897,31915},
             [questKeys.objectives] = {{{66550,nil,Questie.ICON_TYPE_PET_BATTLE},{66551,nil,Questie.ICON_TYPE_PET_BATTLE},{66552,nil,Questie.ICON_TYPE_PET_BATTLE},{66553,nil,Questie.ICON_TYPE_PET_BATTLE}}},
+            [questKeys.nextQuestInChain] = 0,
         },
         [31922] = { -- Nicki Tinytech
             [questKeys.requiredSpell] = 119467,
@@ -7058,6 +7100,7 @@ function MopQuestFixes.Load()
             [questKeys.objectives] = {{{66557,nil,Questie.ICON_TYPE_PET_BATTLE}}},
         },
         [31927] = { -- Battle Pet Tamers: Northrend
+            [questKeys.preQuestSingle] = {31920},
             [questKeys.requiredSpell] = 119467,
             [questKeys.objectives] = {{{66635,nil,Questie.ICON_TYPE_PET_BATTLE},{66636,nil,Questie.ICON_TYPE_PET_BATTLE},{66638,nil,Questie.ICON_TYPE_PET_BATTLE},{66639,nil,Questie.ICON_TYPE_PET_BATTLE}}},
         },
@@ -7066,6 +7109,7 @@ function MopQuestFixes.Load()
             [questKeys.objectives] = {{{66675,nil,Questie.ICON_TYPE_PET_BATTLE}}},
         },
         [31929] = { -- Battle Pet Tamers: Northrend
+            [questKeys.preQuestSingle] = {31920},
             [questKeys.requiredSpell] = 119467,
             [questKeys.objectives] = {{{66635,nil,Questie.ICON_TYPE_PET_BATTLE},{66636,nil,Questie.ICON_TYPE_PET_BATTLE},{66638,nil,Questie.ICON_TYPE_PET_BATTLE},{66639,nil,Questie.ICON_TYPE_PET_BATTLE}}},
         },
@@ -7126,18 +7170,18 @@ function MopQuestFixes.Load()
             [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Start the event"),0,{{"monster",66744}}}},
         },
         [31945] = { -- Learn and Grow VI: Gina's Vote
-            [questKeys.objectives] = {{{58563,nil,Questie.ICON_TYPE_INTERACT},{63165,nil,Questie.ICON_TYPE_INTERACT}},nil,{{74843}}},
+            [questKeys.objectives] = {nil,nil,{{74843}},nil,{{{63160,63164,63165},63165,nil,Questie.ICON_TYPE_INTERACT},{{58563},58563,nil,Questie.ICON_TYPE_INTERACT}}},
             [questKeys.requiredSourceItems] = {80591},
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,10},{factionIDs.GINA_MUDCLAW,26}},
         },
         [31946] = { -- Mung-Mung's Vote III: The Great Carrot Caper
-            [questKeys.objectives] = {{{58563,nil,Questie.ICON_TYPE_INTERACT},{63154,nil,Questie.ICON_TYPE_INTERACT}},nil,{{74841}}},
+            [questKeys.objectives] = {nil,nil,{{74841}},nil,{{{63154,63156,63158},63154,nil,Questie.ICON_TYPE_INTERACT},{{58563},58563,nil,Questie.ICON_TYPE_INTERACT}}},
             [questKeys.preQuestSingle] = {30259},
             [questKeys.requiredSourceItems] = {80590},
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,15}},
         },
         [31947] = { -- Farmer Fung's Vote III: Crazy For Cabbage
-            [questKeys.objectives] = {{{58563,nil,Questie.ICON_TYPE_INTERACT},{58567,nil,Questie.ICON_TYPE_INTERACT}},nil,{{74840}}},
+            [questKeys.objectives] = {nil,nil,{{74840}},nil,{{{58567,63157,60113},58567,nil,Questie.ICON_TYPE_INTERACT},{{58563},58563,nil,Questie.ICON_TYPE_INTERACT}}},
             [questKeys.preQuestSingle] = {30518},
             [questKeys.requiredSourceItems] = {79102},
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,5},{factionIDs.FARMER_FUNG,21}},
@@ -7146,7 +7190,7 @@ function MopQuestFixes.Load()
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,15}},
         },
         [31949] = { -- Nana's Vote III: Witchberry Julep
-            [questKeys.objectives] = {{{59990,nil,Questie.ICON_TYPE_INTERACT},{66085,nil,Questie.ICON_TYPE_INTERACT}},nil,{{74846}}},
+            [questKeys.objectives] = {nil,nil,{{74846}},nil,{{{66080,66084,66085},66085,nil,Questie.ICON_TYPE_INTERACT},{{58563},58563,nil,Questie.ICON_TYPE_INTERACT}}},
             [questKeys.preQuestSingle] = {31948},
             [questKeys.requiredSourceItems] = {89326},
             [questKeys.reputationReward] = {{factionIDs.THE_TILLERS,15}},
@@ -7257,21 +7301,29 @@ function MopQuestFixes.Load()
             [questKeys.nextQuestInChain] = 0, -- not exclusive to 31977!
         },
         [31981] = { -- Exceeding Expectations
+            [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31920},
+            [questKeys.nextQuestInChain] = 0,
         },
         [31982] = { -- Exceeding Expectations
+            [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31920},
+            [questKeys.nextQuestInChain] = 0,
         },
         [31983] = { -- A Brief Reprieve
+            [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31928},
         },
         [31984] = { -- A Brief Reprieve
+            [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31928},
         },
         [31985] = { -- The Triumphant Return
+            [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31970},
         },
         [31986] = { -- The Triumphant Return
+            [questKeys.requiredSpell] = 119467,
             [questKeys.preQuestSingle] = {31970},
         },
         [31989] = { -- The Peak of Serenity - Complete Your Training
@@ -7344,7 +7396,7 @@ function MopQuestFixes.Load()
         [32030] = { -- Once in a Hundred Lifetimes
             [questKeys.startedBy] = {{62667,63349}},
             [questKeys.preQuestSingle] = {},
-            [questKeys.preQuestGroup] = {31066,31086,31092,31359,31398,31354},
+            [questKeys.preQuestGroup] = {31066,31092,31359,31398,31354},
         },
         [32035] = { -- Got Silk?
             [questKeys.exclusiveTo] = {30072},
@@ -7352,34 +7404,941 @@ function MopQuestFixes.Load()
         [32038] = { -- Stag Mastery
             [questKeys.preQuestSingle] = {30181},
         },
-        [32175] = { -- Darkmoon Pet Battle
+        [32108] = { -- Domination Point
+            [questKeys.reputationReward] = {{factionIDs.HUOJIN_PANDAREN,5},{factionIDs.DOMINANCE_OFFENSIVE,7}},
+        },
+        [32109] = { -- Lion's Landing
+            [questKeys.reputationReward] = {{factionIDs.ALLIANCE,3},{factionIDs.OPERATION_SHIELDWALL,7}},
+        },
+        [32115] = { -- Shackles of the Past
+            [questKeys.preQuestSingle] = {32109}, -- TO DO add spawns to cave map
+            [questKeys.exclusiveTo] = {32119},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32116] = { -- Priorities, People!
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32115,32119,32121,32122,32346,32347},
+        },
+        [32118] = { -- Taking Advantage
+            [questKeys.breadcrumbs] = {32449},
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32120,32342,32343,32344,32345,32348},
+        },
+        [32119] = { -- It Is A Mystery
+            [questKeys.preQuestSingle] = {32109}, -- TO DO add spawns to cave map
+            [questKeys.exclusiveTo] = {32115},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32120] = { -- Legacy of Ogudei
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32121] = { -- The Spirit Trap
+            [questKeys.preQuestSingle] = {32109}, -- TO DO add spawns to cave map
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32122] = { -- Ogudei's Lieutenants
+            [questKeys.preQuestSingle] = {32109}, -- TO DO add spawns to cave map
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12}},
+        },
+        [32123] = { -- Death on Two Legs
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{67425,67689,67905,67913,69029,67354},67354}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32126] = { -- Tear It Up
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{67639,67969},67639,nil,Questie.ICON_TYPE_OBJECT}}},
+        },
+        [32127] = { -- All Dead, All Dead
+            [questKeys.preQuestGroup] = {32126,32235},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32128] = { -- Another One Bites the Dust
+            [questKeys.preQuestSingle] = {},
+            [questKeys.preQuestGroup] = {32126,32235},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+            [questKeys.objectives] = {nil,{{216232},{216231}}},
+        },
+        [32130] = { -- Good Luck, Have Fun
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32131] = { -- We Require More Minerals!
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_SLAY,l10n("Kill them near stone blocks"),0,{{"monster",67449}}}},
+            [questKeys.exclusiveTo] = {32134},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32132] = { -- Worker Harassment
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32133] = { -- Sentry Wards
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.objectives] = {{{67744,nil,Questie.ICON_TYPE_OBJECT},{67742,nil,Questie.ICON_TYPE_OBJECT},{67743,nil,Questie.ICON_TYPE_OBJECT}}},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32134] = { -- Hard Counter
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32131},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32135] = { -- Hero Killer
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.breadcrumbs] = {32450},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32136] = { -- Work Order: Fuel
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.nextQuestInChain] = 32137,
+            [questKeys.exclusiveTo] = {32138,32140},
+        },
+        [32137] = { -- Runnin' On Empty
+            [questKeys.preQuestGroup] = {32108,32136},
+            [questKeys.exclusiveTo] = {32141,32236,32139,32238},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32138] = { -- Work Order: Lumber
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.nextQuestInChain] = 32139,
+            [questKeys.exclusiveTo] = {32136,32140},
+        },
+        [32139] = { -- Stacked!
+            [questKeys.preQuestSingle] = {},
+            [questKeys.preQuestGroup] = {32108,32138},
+            [questKeys.objectives] = {nil,{{216177}}},
+            [questKeys.exclusiveTo] = {32137,32237,32141,32236},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32140] = { -- Work Order: Fuel
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.nextQuestInChain] = 32141,
+            [questKeys.exclusiveTo] = {32136,32138},
+        },
+        [32141] = { -- Power Metal
+            [questKeys.preQuestSingle] = {},
+            [questKeys.preQuestGroup] = {32108,32140},
+            [questKeys.exclusiveTo] = {32137,32237,32139,32238},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32142] = { -- We Will Rock You
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.breadcrumbs] = {32451},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32143] = { -- A Kind of Magic
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.objectives] = {{{67544,nil,Questie.ICON_TYPE_INTERACT},{67546,nil,Questie.ICON_TYPE_INTERACT},{67547,nil,Questie.ICON_TYPE_INTERACT}}},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32144] = { -- Under Pressure
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32145] = { -- Don't Lose Your Head
+            [questKeys.preQuestSingle] = {32143},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12}},
+        },
+        [32146] = { -- Hammer to Fall
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32148] = { -- Attack! Move!
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32149] = { -- Resource Gathering
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32150] = { -- Supply Block
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32151] = { -- Tower Defense
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32152},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_SLAY,l10n("Kill them near stone blocks"),0,{{"monster",67449}}}},
+        },
+        [32152] = { -- Siege Damage
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32151},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+            [questKeys.objectives] = {nil,nil,{{92493}},nil,{{{67671},67671}}},
+        },
+        [32153] = { -- Hero Killer
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12}},
+        },
+        [32154] = { -- Burn Out!
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32155},
+            [questKeys.objectives] = {nil,{{216743},{216744},{216745}}},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32155] = { -- Necessary Breaks
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32154},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32156] = { -- It's Only Right
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32157] = { -- The Only Good Goblin...
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.breadcrumbs] = {32452},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{67281,67283,67563,67564,67637,67638,67869,67870,67871,67873},67873}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32158] = { -- Two Step Program
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32433},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12}},
+        },
+        [32159] = { -- Circle of Life
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32446},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32161] = { -- Beastmaster's Hunt: The Crane
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32162] = { -- Beastmaster's Hunt: The Tiger
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32163] = { -- Beastmaster's Hunt: The Crab
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32164] = { -- Beastmaster's Hunt: The Crane
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32165] = { -- Beastmaster's Hunt: The Tiger
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32166] = { -- Beastmaster's Hunt: The Crab
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32167] = { -- Ancient's Fall
+            [questKeys.startedBy] = {{67436}},
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31}},
+            [questKeys.exclusiveTo] = {32168,32169},
+        },
+        [32168] = { -- End of an Elder
+            [questKeys.startedBy] = {{67438}},
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31}},
+            [questKeys.exclusiveTo] = {32167,32169},
+        },
+        [32169] = { -- A Colossal Victory
+            [questKeys.startedBy] = {{67439}},
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31}},
+            [questKeys.exclusiveTo] = {32167,32168},
+        },
+        [32170] = { -- Ancient's Fall
+            [questKeys.startedBy] = {{67555}},
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+            [questKeys.exclusiveTo] = {32171,32172},
+        },
+        [32171] = { -- End of an Elder
+            [questKeys.startedBy] = {{67556}},
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+            [questKeys.exclusiveTo] = {32170,32172},
+        },
+        [32172] = { -- A Colossal Victory
+            [questKeys.startedBy] = {{67557}},
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+            [questKeys.exclusiveTo] = {32170,32171},
+        },
+        [32175] = { -- Darkmoon Pet Battle!
             [questKeys.requiredSpell] = 119467,
             [questKeys.objectives] = {{{67370,nil,Questie.ICON_TYPE_PET_BATTLE}}},
         },
+        [32181] = { -- Beastmaster's Quarry: The Crane
+            [questKeys.preQuestSingle] = {32161},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32182] = { -- Beastmaster's Quarry: The Tiger
+            [questKeys.preQuestSingle] = {32162},
+            [questKeys.questFlags] = questFlags.DAILY,
+            -- [questKeys.startedBy] = {{67498}}, -- need to see if also by 67438 north of the horde base
+        },
+        [32183] = { -- Beastmaster's Quarry: The Crab
+            [questKeys.preQuestSingle] = {32163},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32184] = { -- Beastmaster's Quarry: The Crane
+            [questKeys.preQuestSingle] = {32164},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32185] = { -- Beastmaster's Quarry: The Tiger
+            [questKeys.preQuestSingle] = {32165},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.startedBy] = {{67438,67498}},
+        },
+        [32186] = { -- Beastmaster's Quarry: The Crab
+            [questKeys.preQuestSingle] = {32166},
+            [questKeys.questFlags] = questFlags.DAILY,
+        },
+        [32190] = { -- To Mogujia
+            [questKeys.preQuestSingle] = {32372},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,11850},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+            [questKeys.objectives] = {{{67581,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Mogujia"),0,{{"monster",68681}}}},
+        },
+        [32191] = { -- Ancient Guardians
+            [questKeys.preQuestSingle] = {32190},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,11850},
+        },
+        [32192] = { -- Bloodlines
+            [questKeys.preQuestSingle] = {32190},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,11850},
+            [questKeys.objectives] = {{{67587}}},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_SLAY,l10n("Kill the ones near Blood Elves in fire pillars"),0,{{"monster",67587}}}},
+        },
+        [32193] = { -- To Mogujia
+            [questKeys.preQuestSingle] = {32362},
+            [questKeys.objectives] = {{{67682,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,15800},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Mogujia"),0,{{"monster",68741}}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32194] = { -- Bad Blood
+            [questKeys.preQuestSingle] = {32193},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,15800},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32197] = { -- Mystery Meatloaf
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32199},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32199] = { -- Krasarang Steampot
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32197},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32214] = { -- Bilgewater Infiltrators
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32221},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32221] = { -- Storming the Beach
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32214},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{67354,67425,67689,67905,69029,67971},67971}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32222] = { -- Wanted: Chief Engineer Cogwrench
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32223},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32223] = { -- Wanted: Lieutenant Ethan Jacobson
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32222},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32235] = { -- Flash! Aaaaaahhhh!
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32236] = { -- Bug Off!
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.exclusiveTo] = {32136,32137,32237,32138,32139,32238},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32237] = { -- Precious Resource
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.exclusiveTo] = {32141,32236,32138,32139,32140,32238},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32238] = { -- Universal Remote-Explode
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.exclusiveTo] = {32136,32137,32237,32140,32141,32236},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32242] = { -- Buried Secrets
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,3950},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32243] = { -- The Source of Korune Power
+            [questKeys.preQuestSingle] = {32193},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,15800},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32244] = { -- The Korune
+            [questKeys.preQuestSingle] = {32190},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,11850},
+        },
+        [32246] = { -- Meet the Scout
+            [questKeys.reputationReward] = {{factionIDs.ALLIANCE,3},{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
         [32247] = { -- A King Among Men
+            [questKeys.preQuestSingle] = {32246},
             [questKeys.objectives] = {{{68331,nil,Questie.ICON_TYPE_EVENT},{68312,nil,Questie.ICON_TYPE_EVENT}},nil,nil,nil,{{{68332,68333,68334},68332}}},
+            [questKeys.reputationReward] = {{factionIDs.ALLIANCE,3},{factionIDs.OPERATION_SHIELDWALL,12}},
+        },
+        [32248] = { -- A Little Patience
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32249] = { -- Meet the Scout
+            [questKeys.reputationReward] = {{factionIDs.HUOJIN_PANDAREN,1},{factionIDs.DOMINANCE_OFFENSIVE,4}},
         },
         [32250] = { -- The Might of the Warchief
-            [questKeys.objectives] = {{{67927,nil,Questie.ICON_TYPE_EVENT},{67926,nil,Questie.ICON_TYPE_EVENT}},nil,nil,nil,{{{67900,67901,67902},67900}}},
+            [questKeys.objectives] = {{{67927,nil,Questie.ICON_TYPE_EVENT},{67926,nil,Questie.ICON_TYPE_TALK}},nil,nil,nil,{{{67900,67901,67902},67900}}},
+            [questKeys.preQuestSingle] = {32249},
+            [questKeys.reputationReward] = {{factionIDs.HUOJIN_PANDAREN,5},{factionIDs.DOMINANCE_OFFENSIVE,12}},
         },
         [32251] = { -- Dagger in the Dark
-            [questKeys.objectives] = {{{67939,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.objectives] = {},
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32256] = { -- Rise Of An Empire
+            [questKeys.preQuestSingle] = {32251},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Shrine"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{67840,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,3950},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32257] = { -- Voice of the Gods
+            [questKeys.objectives] = {{{67833,nil,Questie.ICON_TYPE_INTERACT}},nil,{{92425}}},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,3950},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32284] = { -- Someone You Should See
+            [questKeys.preQuestSingle] = {32257},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,7900},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Binan Village"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{67866,nil,Questie.ICON_TYPE_EVENT}}},
+        },
+        [32315] = { -- Anduin's Plea
+            [questKeys.preQuestGroup] = {32194,32243},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,19750},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Shrine"),0,{{"monster",68741}}}},
+            [questKeys.objectives] = {{{67948,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+        },
+        [32316] = { -- Heart Of The Alliance
+            [questKeys.preQuestSingle] = {32315},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,19750},
+            [questKeys.objectives] = {{{68006,nil,Questie.ICON_TYPE_INTERACT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,7}},
         },
         [32317] = { -- Seeking the Soulstones
             [questKeys.objectives] = {nil,nil,{{92494},{92495},{92496},{92497}}},
         },
+        [32318] = { -- Regeneration Takes Time
+            [questKeys.preQuestSingle] = {32284},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,7900},
+        },
+        [32319] = { -- Find Thrall!
+            [questKeys.preQuestSingle] = {32318},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,7900},
+            [questKeys.reputationReward] = {{factionIDs.DARKSPEAR_TROLLS,5},{factionIDs.DOMINANCE_OFFENSIVE,31}},
+            [questKeys.objectives] = {{{68023,nil,Questie.ICON_TYPE_EVENT}}},
+        },
+        [32320] = { -- The Horde Is Family
+            [questKeys.preQuestSingle] = {32319},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,7900},
+            [questKeys.reputationReward] = {{factionIDs.DARKSPEAR_TROLLS,5},{factionIDs.DOMINANCE_OFFENSIVE,6}},
+        },
+        [32321] = { -- The Monkey King
+            [questKeys.preQuestSingle] = {32355},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,35500},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+            [questKeys.objectives] = {{{68004,nil,Questie.ICON_TYPE_TALK},{68150,nil,Questie.ICON_TYPE_EVENT},{68005}}},
+        },
+        [32326] = { -- Insertion
+            [questKeys.preQuestSingle] = {32392},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,35500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+            [questKeys.objectives] = {nil,{{216710}}},
+        },
+        [32327] = { -- The Darnassus Mission
+            [questKeys.preQuestSingle] = {32326},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,35500},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Start the event"),0,{{"monster",68077}}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,15},{factionIDs.HORDE,6}},
+            [questKeys.objectives] = {{{68076,nil,Questie.ICON_TYPE_EVENT}},{{216347}}},
+        },
+        [32328] = { -- Victorious Return
+            [questKeys.preQuestSingle] = {32327},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,35500},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Go through the portal"),0,{{"monster",68582}}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,15}},
+        },
         [32329] = { -- Get My Results!
             [questKeys.objectives] = {nil,{{215126}}},
+            [questKeys.preQuestSingle] = {32352},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,23700},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.SILVERMOON_CITY,31}},
+        },
+        [32330] = { -- What's in the Box?
+            [questKeys.startedBy] = {{16802}},
+            [questKeys.preQuestSingle] = {32329},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,23700},
+            [questKeys.objectives] = {{{68430,nil,Questie.ICON_TYPE_EVENT},{68086,nil,Questie.ICON_TYPE_TALK},{68085,nil,Questie.ICON_TYPE_TALK},{68259}}},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_OBJECT,l10n("Open the box"),0,{{"object",216484}}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,7},{factionIDs.SILVERMOON_CITY,7}},
+        },
+        [32331] = { -- The Kirin Tor
+            [questKeys.preQuestGroup] = {32383,32397},
+            [questKeys.objectives] = {nil,{{216420}}},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,11850},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+        },
+        [32332] = { -- The First Riddle: Mercy
+            [questKeys.preQuestSingle] = {32321},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,35500},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_OBJECT,l10n("Open the amber"),0,{{"object",216360}}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32333] = { -- The Second Riddle: Fellowship
+            [questKeys.preQuestSingle] = {32321},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,35500},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32334] = { -- The Third Riddle: Strength
+            [questKeys.preQuestSingle] = {32321},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,35500},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32335] = { -- The Greatest Prank
+            [questKeys.preQuestSingle] = {},
+            [questKeys.preQuestGroup] = {32332,32333,32334},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,35500},
+            [questKeys.objectives] = {{{68538,nil,Questie.ICON_TYPE_EVENT}}},
+        },
+        [32336] = { -- The Handle
+            [questKeys.preQuestSingle] = {32335},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,39500},
+        },
+        [32337] = { -- The Head
+            [questKeys.preQuestSingle] = {32335},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,39500},
+            [questKeys.objectives] = {{{68554,nil,Questie.ICON_TYPE_TALK}},nil,{{92560}}},
+        },
+        [32338] = { -- The Harmonic Ointment
+            [questKeys.preQuestSingle] = {32335},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,39500},
+        },
+        [32341] = { -- Demonstrate Your Power
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{68175,68176,68204,68205,68206},68206}}},
+        },
+        [32342] = { -- The Spirit Trap
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32343] = { -- Ogudei's Lieutenants
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32344] = { -- It Is A Mystery
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32345},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32345] = { -- We're Not Monsters!
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.exclusiveTo] = {32344},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32346] = { -- Oi Ain't Afraid o' No Ghosts!
+            [questKeys.preQuestSingle] = {32109}, -- TO DO add spawns to cave map
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32347] = { -- Eviction Notice
+            [questKeys.preQuestSingle] = {32109}, -- TO DO add spawns to cave map
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32348] = { -- Kick 'em While They're Down
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32351] = { -- Echoes of Thunder
+            [questKeys.preQuestSingle] = {32384},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,19750},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Shrine"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{68287,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31}},
+        },
+        [32352] = { -- A Gathering Storm
+            [questKeys.preQuestSingle] = {32351},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,19750},
+            [questKeys.objectives] = {{{68284,nil,Questie.ICON_TYPE_INTERACT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,7},{factionIDs.HUOJIN_PANDAREN,27}},
+        },
+        [32355] = { -- The Harmonic Mallet
+            [questKeys.preQuestSingle] = {32423},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,35500},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Valley of Emperors"),0,{{"monster",68741}}}},
+            [questKeys.objectives] = {{{68004,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,33}},
+        },
+        [32362] = { -- The Fate of Dalaran
+            [questKeys.preQuestSingle] = {32331},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,11850},
+            [questKeys.objectives] = {{{68108,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.reputationReward] = {{factionIDs.ALLIANCE,6},{factionIDs.OPERATION_SHIELDWALL,7}},
+        },
+        [32363] = { -- The Kun-Lai Expedition
+            [questKeys.preQuestSingle] = {32330},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,27650},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Garrosh'ar Advance"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{68287,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32368] = { -- Memory Wine
+            [questKeys.preQuestSingle] = {32448},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,27650},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+            [questKeys.objectives] = {{{68362,nil,Questie.ICON_TYPE_EVENT},{68357,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,7}},
+        },
+        [32370] = { -- The Kun-Lai Expedition
+            [questKeys.preQuestSingle] = {32316},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,23700},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Grummle Bazaar"),0,{{"monster",68741}}}},
+            [questKeys.objectives] = {{{68375,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32371] = { -- Memory Wine
+            [questKeys.preQuestSingle] = {32377},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,23700},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32372] = { -- De-Subjugation
+            [questKeys.preQuestSingle] = {32320},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,7900},
+            [questKeys.reputationReward] = {{factionIDs.DARKSPEAR_TROLLS,7},{factionIDs.DOMINANCE_OFFENSIVE,32}},
+        },
+        [32373] = { -- The Measure of a Leader
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestSingle] = {31483},
+            [questKeys.objectives] = {{{64616,nil,Questie.ICON_TYPE_TALK}}},
+        },
+        [32374] = { -- The Prince's Pursuit
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.requiredLevel] = 90,
+            [questKeys.questLevel] = 90,
+            [questKeys.preQuestSingle] = {32373},
+        },
+        [32376] = { -- To the Valley!
+            [questKeys.preQuestGroup] = {32191,32192,32244},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,15800},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Valley of Emperors"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{68370,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,4}},
+        },
+        [32377] = { -- A Kor'kron In Our Midst
+            [questKeys.preQuestSingle] = {32370},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,23700},
+            [questKeys.requiredSourceItems] = {92763,92764,92765},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32378] = { -- Clearing a Path
+            [questKeys.preQuestSingle] = {32376},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,15800},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31}},
+        },
+        [32379] = { -- Legacy of the Korune
+            [questKeys.preQuestSingle] = {32376},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,15800},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31}},
         },
         [32380] = { -- The Best Around
-            [questKeys.objectives] = {{{68952,nil,Questie.ICON_TYPE_EVENT},{68526,nil,Questie.ICON_TYPE_TALK}},{{440009,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.preQuestSingle] = {32248},
+            [questKeys.objectives] = {{{68952,nil,Questie.ICON_TYPE_EVENT},{68526,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,3950},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32381] = { -- To Catch A Spy
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Grab the drinks"),0,{{"monster",68526}}}},
+            [questKeys.objectives] = {{{68537,nil,Questie.ICON_TYPE_TALK},{68540,nil,Questie.ICON_TYPE_TALK},{68539,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,3950},
+            [questKeys.requiredSourceItems] = {92975,92976,92977},
+            [questKeys.nextQuestInChain] = 32426,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32382] = { -- He's In Deep
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Fire Camp Bataar"),0,{{"monster",68741}}}},
+            [questKeys.preQuestSingle] = {32381},
+            [questKeys.objectives] = {{{68417,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,7900},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32383] = { -- Bugging Out
+            [questKeys.preQuestSingle] = {32382},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,7900},
+            [questKeys.objectives] = {{{68913,nil,Questie.ICON_TYPE_OBJECT},{68913,nil,Questie.ICON_TYPE_OBJECT},{68913,nil,Questie.ICON_TYPE_OBJECT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32384] = { -- Trapping the Leader
+            [questKeys.preQuestGroup] = {32378,32379},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,15800},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32388] = { -- A Change of Command
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestGroup] = {32374,32474},
+        },
+        [32389] = { -- The Lion Roars
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestGroup] = {32374,32474},
+        },
+        [32390] = { -- Call of the Packmaster
+            [questKeys.preQuestGroup] = {32388,32389},
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.objectives] = {{{64616,nil,Questie.ICON_TYPE_TALK}}},
+        },
+        [32391] = { -- The Ruins of Korune
+            [questKeys.preQuestSingle] = {32368},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,31650},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Ruins of Korune"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{68337,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,1}},
+        },
+        [32392] = { -- The Divine Bell
+            [questKeys.finishedBy] = {{68337}},
+            [questKeys.preQuestSingle] = {32391},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,31650},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,7},{factionIDs.HORDE,6}},
+        },
+        [32393] = { -- The Ruins of Korune
+            [questKeys.preQuestSingle] = {32371},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,27650},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to the Ruins of Korune"),0,{{"monster",68741}}}},
+            [questKeys.objectives] = {{{67734,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+        },
+        [32394] = { -- The Divine Bell
+            [questKeys.preQuestSingle] = {32393},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,27650},
+            [questKeys.finishedBy] = {{67951}},
+            [questKeys.objectives] = {{{68504}},{{216678}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,7}},
+        },
+        [32397] = { -- He Won't Even Miss It
+            [questKeys.preQuestSingle] = {32382},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,7900},
+            [questKeys.objectives] = {{{68413,nil,Questie.ICON_TYPE_INTERACT}},nil,{{92804}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32398] = { -- The Bell Speaks
+            [questKeys.preQuestSingle] = {32412},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,42000},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Emperor's Reach"),0,{{"monster",68681}}}},
+            [questKeys.objectives] = {{{67844,nil,Questie.ICON_TYPE_EVENT}}},
+        },
+        [32399] = { -- Breath of Darkest Shadow
+            [questKeys.preQuestSingle] = {32398},
+            [questKeys.objectives] = {{{68225},{68987,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,42000},
+        },
+        [32400] = { -- The Bell Speaks
+            [questKeys.preQuestGroup] = {32336,32337,32338},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,42000},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_TALK,l10n("Fly to Emperor's Reach"),0,{{"monster",68741}}}},
+            [questKeys.objectives] = {{{68939,nil,Questie.ICON_TYPE_EVENT}}},
+        },
+        [32401] = { -- Breath of Darkest Shadow
+            [questKeys.preQuestSingle] = {32400},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,42000},
+            [questKeys.objectives] = {{{68936}},{{216721}}},
+        },
+        [32402] = { -- The Situation In Dalaran
+            [questKeys.preQuestSingle] = {32328},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.objectives] = {{{67785,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,33}},
+        },
+        [32403] = { -- It Starts in the Sewers
+            [questKeys.preQuestSingle] = {32402},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.objectives] = {{{68695,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32404] = { -- Violence in the Arena
+            [questKeys.preQuestSingle] = {32403},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32405] = { -- Hand of the Silver Covenant
+            [questKeys.preQuestSingle] = {32404},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32406] = { -- A Tactical Assault
+            [questKeys.preQuestSingle] = {32405},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32408] = { -- The Silver Covenant's Stronghold
+            [questKeys.preQuestSingle] = {32406},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32409] = { -- The Kirin Tor's True Colors
+            [questKeys.preQuestSingle] = {32406},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32410] = { -- Krasus' Landing
+            [questKeys.preQuestSingle] = {32406},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.objectives] = {{{68728,nil,Questie.ICON_TYPE_INTERACT}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
         },
         [32411] = { -- The Remaining Sunreavers
+            [questKeys.preQuestGroup] = {32408,32409,32410},
             [questKeys.objectives] = {{{68711,nil,Questie.ICON_TYPE_INTERACT},{68714,nil,Questie.ICON_TYPE_INTERACT},{68715,nil,Questie.ICON_TYPE_INTERACT},{68716,nil,Questie.ICON_TYPE_INTERACT},{68717,nil,Questie.ICON_TYPE_INTERACT}}},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,5},{factionIDs.HORDE,5}},
+        },
+        [32412] = { -- One Last Grasp
+            [questKeys.preQuestSingle] = {32411},
+            [questKeys.objectives] = {{{68632},{68635,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.extraObjectives] = {{nil,Questie.ICON_TYPE_OBJECT,l10n("Go through the portal"),0,{{"monster",68636}}}},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,6},{factionIDs.HORDE,7}},
+        },
+        [32413] = { -- A Return to Krasarang
+            [questKeys.preQuestSingle] = {32412},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,39500},
+            [questKeys.exclusiveTo] = {32398},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,31},{factionIDs.HORDE,5}},
+        },
+        [32414] = { -- Darnassus Attacked?
+            [questKeys.preQuestSingle] = {32394},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {{{67848,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,33}},
+        },
+        [32416] = { -- Jaina's Resolution
+            [questKeys.preQuestSingle] = {32460},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {nil,{{216720}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,33}},
+        },
+        [32417] = { -- Sewer Cleaning
+            [questKeys.preQuestSingle] = {32416},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{68756,68757,68758,68647},68647}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31},{factionIDs.ALLIANCE,5}},
+        },
+        [32418] = { -- Unfair Trade
+            [questKeys.preQuestSingle] = {32416},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31},{factionIDs.ALLIANCE,5}},
+        },
+        [32419] = { -- Nowhere to Hide
+            [questKeys.preQuestSingle] = {32416},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {nil,nil,nil,nil,{{{68051,68760,68761,68050},68050}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31},{factionIDs.ALLIANCE,5}},
+        },
+        [32420] = { -- Cashing Out
+            [questKeys.preQuestSingle] = {32416},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12},{factionIDs.ALLIANCE,5}},
+        },
+        [32421] = { -- Nowhere to Run
+            [questKeys.preQuestSingle] = {32416},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {{{68762,nil,Questie.ICON_TYPE_INTERACT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12},{factionIDs.ALLIANCE,5}},
+        },
+        [32423] = { -- What Had To Be Done
+            [questKeys.preQuestSingle] = {},
+            [questKeys.preQuestGroup] = {32417,32418,32419,32420,32421},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {{{68687,nil,Questie.ICON_TYPE_TALK}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,6},{factionIDs.ALLIANCE,6}},
+        },
+        [32426] = { -- Stirred, Not Shaken
+            [questKeys.preQuestSingle] = {32381},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,3950},
+            [questKeys.nextQuestInChain] = 32382,
+            [questKeys.requiredSourceItems] = {92978},
+            [questKeys.objectives] = {{{68531,nil,Questie.ICON_TYPE_EVENT}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,15}},
+        },
+        [32427] = { -- The Measure of a Leader
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestSingle] = {31483},
+            [questKeys.objectives] = {{{64616,nil,Questie.ICON_TYPE_TALK}}},
         },
         [32428] = { -- Pandaren Spirit Tamer
             [questKeys.preQuestSingle] = {31951},
             [questKeys.objectives] = {{{68463},{68465},{68464},{68462}}},
+        },
+        [32429] = { -- The Prince's Pursuit
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.requiredLevel] = 90,
+            [questKeys.questLevel] = 90,
+            [questKeys.preQuestSingle] = {32427},
+        },
+        [32430] = { -- A Change of Command
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestGroup] = {32429,32476},
+        },
+        [32431] = { -- Glory to the Horde
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestGroup] = {32429,32476},
+        },
+        [32432] = { -- The Soul of the Horde
+            [questKeys.preQuestGroup] = {32430,32431},
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.objectives] = {{{64616,nil,Questie.ICON_TYPE_TALK}}},
+        },
+        [32433] = { -- Undermining the Under Miner
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32158},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,12}},
         },
         [32434] = { -- Burning Pandaren Spirit
             [questKeys.requiredSpell] = 119467,
@@ -7396,6 +8355,70 @@ function MopQuestFixes.Load()
         [32441] = { -- Thundering Pandaren Spirit
             [questKeys.requiredSpell] = 119467,
             [questKeys.objectives] = {{{68465,nil,Questie.ICON_TYPE_PET_BATTLE}}},
+        },
+        [32446] = { -- Dis-Assembly Required
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.exclusiveTo] = {32159},
+            [questKeys.questFlags] = questFlags.DAILY,
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,4}},
+        },
+        [32448] = { -- Ties with the Past
+            [questKeys.preQuestSingle] = {32363},
+            [questKeys.requiredMinRep] = {factionIDs.DOMINANCE_OFFENSIVE,27650},
+            [questKeys.reputationReward] = {{factionIDs.DOMINANCE_OFFENSIVE,12}},
+        },
+        [32449] = { -- The Ruins of Ogudei
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.breadcrumbForQuestId] = 32118,
+        },
+        [32450] = { -- The Time Is Now!
+            [questKeys.preQuestSingle] = {32108},
+            [questKeys.breadcrumbForQuestId] = 32135,
+        },
+        [32451] = { -- Send A Message
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.breadcrumbForQuestId] = 32142,
+        },
+        [32452] = { -- And Then There Were Goblins
+            [questKeys.preQuestSingle] = {32109},
+            [questKeys.breadcrumbForQuestId] = 32157,
+        },
+        [32455] = { -- The Silence
+            [questKeys.preQuestSingle] = {32401},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,42000},
+            [questKeys.objectives] = {{{68928,nil,Questie.ICON_TYPE_EVENT}}},
+        },
+        [32457] = { -- The Thunder King
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestSingle] = {32390},
+            [questKeys.breadcrumbForQuestId] = 32591,
+            [questKeys.requiredRaces] = raceIDs.ALL_ALLIANCE,
+        },
+        [32460] = { -- Tracking the Thieves
+            [questKeys.preQuestSingle] = {32414},
+            [questKeys.requiredMinRep] = {factionIDs.OPERATION_SHIELDWALL,29900},
+            [questKeys.objectives] = {nil,{{216720}}},
+            [questKeys.reputationReward] = {{factionIDs.OPERATION_SHIELDWALL,31}},
+        },
+        [32474] = { -- A Test of Valor
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestSingle] = {32373},
+            [questKeys.objectivesText] = {"Gain the \"A Test of Valor\" Achievement by earning a total of 1600 Valor Points."},
+        },
+        [32476] = { -- A Test of Valor
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestSingle] = {32427},
+            [questKeys.objectivesText] = {"Gain the \"A Test of Valor\" Achievement by earning a total of 1600 Valor Points."},
+        },
+        [32590] = { -- Meet Me Upstairs
+            [questKeys.startedBy] = {{64616}},
+            [questKeys.preQuestSingle] = {32432},
+            [questKeys.breadcrumbForQuestId] = 32591,
+            [questKeys.requiredRaces] = raceIDs.ALL_HORDE,
+        },
+        [32591] = { -- Secrets of the First Empire
+            [questKeys.preQuestSingle] = {32390,32432},
+            [questKeys.breadcrumbs] = {32457,32590},
         },
         [32603] = { -- Beasts of Fable
             [questKeys.requiredSpell] = 119467,
@@ -7473,6 +8496,7 @@ function MopQuestFixes.Load()
             [questKeys.objectives] = {{{61093,nil,Questie.ICON_TYPE_TALK},{59653,nil,Questie.ICON_TYPE_TALK},{64528,nil,Questie.ICON_TYPE_TALK},{71954,nil,Questie.ICON_TYPE_TALK}},nil,nil,nil,{{{61093,59653,64528,71954},61093,nil,Questie.ICON_TYPE_TALK}}},
         },
         [32863] = { -- What We've Been Training For
+            [questKeys.requiredSpell] = 119467,
             [questKeys.objectives] = {{{110001}}},
         },
         [32868] = { -- Beasts of Fable Book II
@@ -7503,6 +8527,10 @@ function MopQuestFixes.Load()
         },
         [33338] = { -- Empowering the Hourglass
             [questKeys.preQuestSingle] = {33336},
+        },
+        [33354] = { -- Den Mother's Demise
+            [questKeys.specialFlags] = specialFlags.REPEATABLE,
+            [questKeys.questFlags] = questFlags.WEEKLY,
         },
         [33375] = { -- Refining The Vision
             [questKeys.preQuestSingle] = {33337},
@@ -7829,7 +8857,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSpell] = -28675, -- ok this is a clusterfuck, we need logic change for this field
             [questKeys.objectivesText] = {"Bring a large supply of potions to an alchemy trainer in any capital city."},
             [questKeys.objectives] = {nil,nil,{{76097},{76098},{93351}}},
-            [questKeys.exclusiveTo] = {92337,92338},
+            [questKeys.exclusiveTo] = {10897,10899,10902,29067,29481,29482,92337,92338},
             [questKeys.zoneOrSort] = -181,
         },
         [92337] = { -- Elixir Master
@@ -7843,7 +8871,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSpell] = -28677, -- ok this is a clusterfuck, we need logic change for this field
             [questKeys.objectivesText] = {"Bring a variety of flasks to an alchemy trainer in any capital city."},
             [questKeys.objectives] = {nil,nil,{{76088},{76087},{76085},{76084}}},
-            [questKeys.exclusiveTo] = {92336,92338},
+            [questKeys.exclusiveTo] = {10897,10899,10902,29067,29481,29482,92336,92338},
             [questKeys.zoneOrSort] = -181,
         },
         [92338] = { -- Transmutation Master
@@ -7857,7 +8885,7 @@ function MopQuestFixes.Load()
             [questKeys.requiredSpell] = -28672, -- ok this is a clusterfuck, we need logic change for this field
             [questKeys.objectivesText] = {"Bring the requested materials to an alchemy trainer in any capital city."},
             [questKeys.objectives] = {nil,nil,{{72104}}},
-            [questKeys.exclusiveTo] = {92336,92337},
+            [questKeys.exclusiveTo] = {10897,10899,10902,29067,29481,29482,92336,92337},
             [questKeys.zoneOrSort] = -181,
         },
     }

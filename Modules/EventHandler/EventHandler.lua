@@ -191,6 +191,61 @@ function EventHandler:RegisterLateEvents()
         end
     end)
 
+    -- Pet Battle Events (MoP onwards)
+    if Expansions.Current >= Expansions.MoP then
+        Questie:RegisterEvent("PET_BATTLE_OPENING_START", function()
+            Questie:Debug(Questie.DEBUG_DEVELOP, "[EVENT] PET_BATTLE_OPENING_START")
+            if Questie.db.profile.trackerEnabled and Questie.db.profile.hideTrackerInPetBattles then
+                local baseFrame = TrackerBaseFrame.baseFrame
+                if baseFrame and baseFrame:IsShown() then
+                    QuestieCombatQueue:Queue(function()
+                        baseFrame:Hide()
+                    end)
+                end
+            end
+        end)
+
+        Questie:RegisterEvent("PET_BATTLE_CLOSE", function()
+            Questie:Debug(Questie.DEBUG_DEVELOP, "[EVENT] PET_BATTLE_CLOSE")
+            if Questie.db.profile.trackerEnabled and Questie.db.profile.hideTrackerInPetBattles then
+                QuestieCombatQueue:Queue(function()
+                    local baseFrame = TrackerBaseFrame.baseFrame
+                    if baseFrame and not baseFrame:IsShown() then
+                        baseFrame:Show()
+                        QuestieTracker:Update()
+                    end
+                end)
+            end
+        end)
+
+        -- Additional pet battle events to handle edge cases
+        Questie:RegisterEvent("PET_BATTLE_PET_CHANGED", function()
+            Questie:Debug(Questie.DEBUG_DEVELOP, "[EVENT] PET_BATTLE_PET_CHANGED")
+            -- Ensure tracker stays hidden during pet changes/deaths
+            if Questie.db.profile.trackerEnabled and Questie.db.profile.hideTrackerInPetBattles and C_PetBattles and C_PetBattles.IsInBattle() then
+                local baseFrame = TrackerBaseFrame.baseFrame
+                if baseFrame and baseFrame:IsShown() then
+                    QuestieCombatQueue:Queue(function()
+                        baseFrame:Hide()
+                    end)
+                end
+            end
+        end)
+
+        Questie:RegisterEvent("PET_BATTLE_PET_ROUND_PLAYBACK_COMPLETE", function()
+            Questie:Debug(Questie.DEBUG_DEVELOP, "[EVENT] PET_BATTLE_PET_ROUND_PLAYBACK_COMPLETE")
+            -- Ensure tracker stays hidden during battle round transitions
+            if Questie.db.profile.trackerEnabled and Questie.db.profile.hideTrackerInPetBattles and C_PetBattles and C_PetBattles.IsInBattle() then
+                local baseFrame = TrackerBaseFrame.baseFrame
+                if baseFrame and baseFrame:IsShown() then
+                    QuestieCombatQueue:Queue(function()
+                        baseFrame:Hide()
+                    end)
+                end
+            end
+        end)
+    end
+
     -- UI Achievement Events
     if Expansions.Current >= Expansions.Wotlk and Questie.db.profile.trackerEnabled then
         Questie:RegisterEvent("ACHIEVEMENT_EARNED", function(_, achieveId)

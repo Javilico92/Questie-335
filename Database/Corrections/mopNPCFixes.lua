@@ -110,6 +110,14 @@ function MopNpcFixes.Load()
             [npcKeys.spawns] = {[zoneIDs.SUNSTRIDER_ISLE] = {{62.26,42.31}}},
             [npcKeys.zoneID] = zoneIDs.SUNSTRIDER_ISLE,
         },
+        [16802] = { -- Lor'themar Theron
+            [npcKeys.spawns] = {
+                [zoneIDs.SILVERMOON_CITY] = {
+                    {53.8,20.23},
+                    {71.03,41.27,phases.THERON_SILVERMOON_CITY_LANDFALL},
+                },
+            },
+        },
         [17087] = { -- Spirit of the Vale
             [npcKeys.spawns] = {[zoneIDs.AMMEN_VALE] = {{32.36,20.7}}},
         },
@@ -1287,6 +1295,10 @@ function MopNpcFixes.Load()
                 [zoneIDs.SCHOLOMANCE_MOP] = {{-1,-1}},
             },
         },
+        [59168] = { -- Shadelight Spore-Cluster
+            [npcKeys.spawns] = {[zoneIDs.VALLEY_OF_THE_FOUR_WINDS] = {{31.73,32.34}}},
+            [npcKeys.zoneID] = zoneIDs.VALLEY_OF_THE_FOUR_WINDS,
+        },
         [59175] = { -- Master Archer
             [npcKeys.spawns] = {[zoneIDs.SCARLET_HALLS] = {{-1,-1}}},
         },
@@ -1501,6 +1513,9 @@ function MopNpcFixes.Load()
         },
         [59550] = { -- Sully "The Pickle" McLeary
             [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{58.55,82.3}}},
+        },
+        [59567] = { -- Chief Yip-Yip
+            [npcKeys.spawns] = {[zoneIDs.VALLEY_OF_THE_FOUR_WINDS] = {{32.32,20.56}}},
         },
         [59572] = { -- Pearlfin Recruit
             [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{59.66,84.53},{59.44,85.22},{58.95,85.14},{59.35,84.73},{59.13,84.57},{60.11,83.93},{59.97,83.53},{59.68,83.93},{59.5,83.86},{59.34,84.17},{59.26,83.69},{59.01,83.69},{58.24,84.33},{58.23,83.89}}},
@@ -2247,6 +2262,9 @@ function MopNpcFixes.Load()
         },
         [61816] = { -- Lin Silentstrike
             [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT]= {{34.96,59.4}}},
+        },
+        [61818] = { -- Needlebottom
+            [npcKeys.spawns] = {[zoneIDs.TOWNLONG_STEPPES]= {{63.08,87.68}}},
         },
         [61819] = { -- Ban Bearheart
             [npcKeys.spawns] = {
@@ -3082,8 +3100,11 @@ function MopNpcFixes.Load()
             [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{28.82,32.62}}},
         },
         [63314] = { -- Wodin the Troll-Servant
-            [npcKeys.spawns] = {[zoneIDs.ARENA_OF_ANNIHILATION] = {{50,18.48}}},
+            [npcKeys.spawns] = {[zoneIDs.ARENA_OF_ANNIHILATION] = {{49.99,18.56}}},
             [npcKeys.zoneID] = zoneIDs.ARENA_OF_ANNIHILATION,
+        },
+        [63316] = { -- Cloudbender Kobo
+            [npcKeys.spawns] = {[zoneIDs.ARENA_OF_ANNIHILATION] = {{45.96,51.27}}},
         },
         [63317] = { -- Captain "Soggy" Su-Dao
             [npcKeys.spawns] = {[zoneIDs.DREAD_WASTES] = {
@@ -3423,6 +3444,9 @@ function MopNpcFixes.Load()
                 [zoneIDs.SCHOLOMANCE_MOP_THE_UPPER_STUDY] = {{49.02,21.01,phases.TALKING_SKULL_STUDY_90}},
             },
         },
+        [64566] = { -- Sunwalker Dezco
+            [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{60.99,22.8}}},
+        },
         [64573] = { -- Warpweaver Ramahesh
             [npcKeys.spawns] = {[zoneIDs.SHRINE_OF_SEVEN_STARS_TOP_FLOOR] = {{56.41,85.44}}},
             [npcKeys.zoneID] = zoneIDs.SHRINE_OF_SEVEN_STARS,
@@ -3437,6 +3461,9 @@ function MopNpcFixes.Load()
         },
         [64599] = { -- Ambersmith Zikk
             [npcKeys.spawns] = {[zoneIDs.DREAD_WASTES] = {{55.02,35.55}}},
+        },
+        [64610] = { -- Lyalia
+            [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{84.29,66.09}}},
         },
         [64616] = { -- Wrathion
             [npcKeys.spawns] = {[zoneIDs.THE_VEILED_STAIR] = {{54.43,72.58}}},
@@ -3925,7 +3952,7 @@ function MopNpcFixes.Load()
             [npcKeys.spawns] = {[zoneIDs.ZANGARMARSH] = {{17.24,50.52}}},
         },
         [66552] = { -- Narrok
-            [npcKeys.spawns] = {[zoneIDs.NAGRAND]={{61,49.4}}},
+            [npcKeys.spawns] = {[zoneIDs.NAGRAND]={{60.97,49.43}}},
         },
         [66553] = { -- Morulu The Elder
             [npcKeys.spawns] = {[zoneIDs.SHATTRATH_CITY] = {{58.76,70.05}}},
@@ -3938,6 +3965,9 @@ function MopNpcFixes.Load()
             [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{34.93,10.63}}},
             [npcKeys.zoneID] = zoneIDs.THE_JADE_FOREST,
         },
+        [66557] = { -- Bloodknight Antari
+            [npcKeys.spawns] = {[zoneIDs.SHADOWMOON_VALLEY] = {{30.51,41.76}}},
+        },
         [66574] = { -- Mishka
             [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{46.13,84.57}}},
         },
@@ -3948,6 +3978,19 @@ function MopNpcFixes.Load()
         [66586] = { -- Wrathion Finale Meeting Kill Credit
             [npcKeys.spawns] = {[zoneIDs.THE_VEILED_STAIR] = {{75.3,76.27}}},
             [npcKeys.zoneID] = zoneIDs.THE_VEILED_STAIR,
+        },
+        [66635] = { -- Beegle Blastfuse
+            [npcKeys.spawns] = {[zoneIDs.HOWLING_FJORD] = {{28.61,33.88}}},
+        },
+        [66636] = { -- Nearly Headless Jacob
+            [npcKeys.spawns] = {[zoneIDs.CRYSTALSONG_FOREST] = {{34.78,10.63}}},
+            [npcKeys.zoneID] = zoneIDs.CRYSTALSONG_FOREST,
+        },
+        [66638] = { -- Okrut Dragonwaste
+            [npcKeys.spawns] = {[zoneIDs.DRAGONBLIGHT] = {{59.02,77.06}}},
+        },
+        [66639] = { -- Gutretch
+            [npcKeys.spawns] = {[zoneIDs.ZUL_DRAK] = {{13.23,66.79}}},
         },
         [66646] = { -- General Nazgrim
             [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{34.78,10.63}}},
@@ -4006,8 +4049,227 @@ function MopNpcFixes.Load()
                 {50.18,10.2,phases.CHEN_AT_BREWGARDEN},
             }},
         },
+        [67359] = { -- Skyfire Gyrocopter X2
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{9.4,59.6},{9.6,59.8},{10,58.8},{10.4,57.6},{11,58},{11.2,56.8},{11.2,59},{11.4,56.2},{11.4,59.8},{11.6,56.6},{11.8,58.4},{12.2,58.6},{12.4,56.4},{12.4,59.8},{12.8,56.4},{13.2,60},{13.4,54.4},{13.4,54.6},{13.4,57},{13.4,57.6},{13.6,54.4},{13.6,54.6},{13.6,59},{16.6,79.6},{16.8,78.8}}},
+        },
         [67370] = { -- Jeremy Feasel
             [npcKeys.spawns] = {[zoneIDs.DARKMOON_FAIRE_ISLAND] = {{47.71,62.65},{-1,-1}}},
+        },
+        [67386] = { -- Sky Admiral Rogers
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{16.48,79.2}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67387] = { -- Tinkmaster Overspark
+            [npcKeys.name] = "Tinkmaster Overspark",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 0,
+        },
+        [67402] = { -- Zazzix "Toasty" Sparkrocket
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{75.86,34.16}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67414] = { -- Vol'jin
+            [npcKeys.name] = "Vol'jin",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6565,
+            [npcKeys.spawns] = {
+                [6565] = {{56,75.4}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+            [npcKeys.questEnds] = {32251},
+        },
+        [67436] = { -- Ancient Bloodcrown Crane
+            [npcKeys.name] = "Ancient Bloodcrown Crane",
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{12.31,63.26}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32167},
+        },
+        [67438] = { -- Krasari Elder
+            [npcKeys.name] = "Krasari Elder",
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+        },
+        [67439] = { -- Colossal Viseclaw
+            [npcKeys.name] = "Colossal Viseclaw",
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{12.62,63.12}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32169},
+        },
+        [67444] = { -- Mishka
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{16.66,78.53}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67498] = { -- Krasari Elder
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{13.94,41.19}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67503] = { -- Ancient Bloodcrown Crane
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{39.26,61.84}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67508] = { -- Colossal Viseclaw
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{56.35,42.16}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67533] = { -- Bixy Buzzsaw
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{20.6,58.0}}}, -- TO DO get ingame coords
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67537] = { -- Daxil "The Gem" Oregrind
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{22.57,62.36}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67553] = { -- Bixy Buzzsaw
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{25.2,60.4}}}, -- TO DO get ingame coords
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67554] = { -- Bixy Buzzsaw
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{22.38,62.28}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67555] = { -- Ancient Bloodcrown Crane
+            [npcKeys.name] = "Ancient Bloodcrown Crane",
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{84.61,18.63}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32170},
+        },
+        [67556] = { -- Krasari Elder
+            [npcKeys.name] = "Krasari Elder",
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{84.32,18.39}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32171},
+        },
+        [67557] = { -- Colossal Viseclaw
+            [npcKeys.name] = "Colossal Viseclaw",
+            [npcKeys.minLevel] = 92,
+            [npcKeys.maxLevel] = 92,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{84.14,18}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32172},
+        },
+        [67560] = { -- King Varian Wrynn
+            [npcKeys.name] = "King Varian Wrynn",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 0,
+        },
+        [67581] = { -- Lor'themar Theron
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{57.06,79.01}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67603] = { -- Fanlyr Silverthorn
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{57.13,78.59}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67626] = { -- Captain Brent the Black
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{12.79,75.79}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67627] = { -- Captain Mulkey
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{15.28,76.37}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67628] = { -- Shademaster Kiryn
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{75.83,34.47}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67630] = { -- Mishka
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.67,32.79}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67631] = { -- Marshal Troteman
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.69,33.08}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67639] = { -- Alliance Supply Drop
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{10.91,67.77},{11.66,67.98},{13.64,69.31},{14.02,68.93},{8.46,64.98},{8.08,61.21},{7.8,61.6},{7.75,60.28},{8.59,59.76},{8.11,59.77},{7.37,59.43},{7.28,60.71},{8.15,63.88},{7.61,62.51},{8.23,62.13},{8.71,63.2},{8.36,63.17},{8.54,64.39},{9.73,64.75},{9.4,65.02}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67682] = { -- Brann Bronzebeard
+            [npcKeys.name] = "Brann Bronzebeard",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{59.83,75.95}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32193},
+        },
+        [67716] = { -- Hilda Hornswaggle
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{59.82,76.04}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67734] = { -- Sarannha Skyglaive
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {
+                [zoneIDs.KUN_LAI_SUMMIT] = {
+                    {59.97,75.32,phases.SARANNHA_AT_MOGUJIA},
+                    {32.9,26.27,phases.SARANNHA_AT_RUINS_OF_KORUNE},
+                },
+            },
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67742] = { -- Docks Sentry Ward Location
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{86.1,33.13}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67743] = { -- Docks Sentry Ward Location
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{87.76,32.74}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67744] = { -- Town Hall Sentry Ward Location
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{86.28,25.57}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67752] = { -- Korune Spellweaver
+            [npcKeys.name] = "Korune Spellweaver",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.12,70.91}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67801] = { -- High Marshal Twinbraid
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{86.53,24.86}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67804] = { -- Dominance Mage
+            [npcKeys.name] = "Dominance Mage",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{57.2,75.8},{57.4,74.4},{57.4,74.6},{58,76.8},{58.4,73.4},{58.4,73.8},{58.4,75.4},{58.4,75.6},{58.6,75.6},{58.8,74.4},{58.8,74.6},{59.8,72},{60,73.8}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67805] = { -- Dominance Knight
+            [npcKeys.name] = "Dominance Knight",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.6,76.8},{57,75.8},{57.2,76.6},{57.2,78.6},{57.4,74.4},{57.4,74.8},{57.4,78.4},{57.6,78.6},{58,70.8},{58,77.6},{58.2,76.8},{58.4,72},{58.4,73.4},{58.4,73.6},{58.4,75.4},{58.4,75.6},{58.6,72},{58.8,75.8},{58.8,76.6},{59,73.8},{59,74.6},{59.4,73.4},{59.6,72.2},{59.6,72.6},{59.8,74.4},{59.8,74.6}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67806] = { -- Silvermoon Runeseeker
+            [npcKeys.name] = "Silvermoon Runeseeker",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{57,75.6},{57.2,76.8},{57.6,75.8},{58.2,73.8},{58.2,75.2},{58.4,76.6},{58.6,74.8},{58.8,73.8},{58.8,75.8},{59.4,73.4},{59.6,74}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
         },
         [67812] = { -- Scout Rokia
             [npcKeys.name] = "Scout Rokia",
@@ -4016,6 +4278,57 @@ function MopNpcFixes.Load()
             [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{8.73,64.36}}},
             [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
             [npcKeys.friendlyToFaction] = "H",
+        },
+        [67833] = { -- Mercurial Guardian
+            [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{18.05,11.73}}},
+            [npcKeys.zoneID] = zoneIDs.VALE_OF_ETERNAL_BLOSSOMS,
+        },
+        [67834] = { -- Fanlyr Silverthorn
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{20.95,15.58}}},
+            [npcKeys.zoneID] = zoneIDs.VALE_OF_ETERNAL_BLOSSOMS,
+        },
+        [67840] = { -- Garrosh Hellscream
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {
+                [zoneIDs.SHRINE_OF_TWO_MOONS_TOP_FLOOR] = {
+                    {32.26,84.86,phases.GARROSH_TOP_FLOOR_WEST},
+                    {65.35,46.47,phases.GARROSH_TOP_FLOOR_EAST},
+                },
+            },
+            [npcKeys.zoneID] = zoneIDs.SHRINE_OF_TWO_MOONS_TOP_FLOOR,
+        },
+        [67844] = { -- Malkorok
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.89,34.07}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67847] = { -- Belloc Brightblade
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{76.32,34.07}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67848] = { -- Seamus Goldenkicks
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.1,33.75}}},
+        },
+        [67866] = { -- Chen Stormstout
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{71.66,93.22}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [67867] = { -- Garrosh Hellscream
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{8.67,64.45}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67881] = { -- Proveditor Grantley
+            [npcKeys.name] = "Proveditor Grantley",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.53,33.55}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questStarts] = {32164,32165,32166},
         },
         [67901] = { -- Alliance Footman
             [npcKeys.name] = "Alliance Footman",
@@ -4033,11 +4346,322 @@ function MopNpcFixes.Load()
             [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
             [npcKeys.friendlyToFaction] = "A",
         },
+        [67905] = { -- 7th Legion Paratrooper
+            [npcKeys.name] = "7th Legion Paratrooper",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6134,
+            [npcKeys.spawns] = {
+                [6134] = {{7.4,60.6},{8,61.8},{8.2,61},{8.4,63},{9,62},{10.4,57.2},{10.6,55},{10.8,65.8},{11,53.2},{11.2,60.8},{11.4,58.4},{11.4,59.4},{11.4,59.6},{11.4,66.8},{11.6,57.6},{11.6,67},{11.8,57.2},{12,55.4},{12,55.6},{12.2,62.4},{13.4,67.8},{13.8,67.6}},
+            },
+            [npcKeys.friendlyToFaction] = "A",
+        },
+        [67913] = { -- Dwarven Mortar Team Engineer
+            [npcKeys.name] = "Dwarven Mortar Team Engineer",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6134,
+            [npcKeys.spawns] = {
+                [6134] = {{7.6,62.4},{7.6,62.6},{8,60},{8,60.8},{9.6,62.2}},
+            },
+            [npcKeys.friendlyToFaction] = "A",
+        },
         [67926] = { -- Grizzle Gearslip
             [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{15.73,57.76}}},
         },
         [67927] = { -- Blood Guard Gro'tash
             [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{10.71,53.15}}},
+        },
+        [67940] = { -- Admiral Taylor
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.55,32.58}}},
+        },
+        [67948] = { -- Anduin Wrynn
+            [npcKeys.spawns] = {[zoneIDs.SHRINE_OF_SEVEN_STARS_TOP_FLOOR] = {{66.17,33.28}}},
+            [npcKeys.zoneID] = zoneIDs.SHRINE_OF_SEVEN_STARS_TOP_FLOOR,
+        },
+        [67951] = { -- Sarannha Skyglaive
+            [npcKeys.name] = "Sarannha Skyglaive",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.spawns] = {[zoneIDs.CRYPT_OF_KORUNE] = {{61.92,25.66}}},
+            [npcKeys.zoneID] = zoneIDs.CRYPT_OF_KORUNE,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32394},
+        },
+        [67969] = { -- Alliance Supply Drop
+            [npcKeys.name] = "Alliance Supply Drop",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{12.98,67.85},{11.53,67.04},{13.88,67.57},{8.08,61.21},{7.8,61.6},{7.75,60.28},{8.59,59.76},{8.11,59.77},{7.37,59.43},{7.28,60.71},{8.15,63.88},{7.61,62.51},{8.23,62.13},{8.71,63.2},{8.36,63.17},{8.54,64.39},{9.73,64.75},{9.4,65.02}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [67976] = { -- Tinkmaster Overspark
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{16.48,79.28}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68003] = { -- The Monkey King
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{48.8,50.48}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68004] = { -- Anduin Wrynn
+            [npcKeys.spawns] = {
+                [zoneIDs.KUN_LAI_SUMMIT] = {{52.96,46.45,phases.ANDUIN_ENTRANCE_OF_TOMB}},
+                [zoneIDs.KRASARANG_WILDS] = {{88.98,31.71,phases.ANDUIN_AT_LIONS_LANDING}},
+            },
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68005] = { -- The Jade Warlord
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{48.95,49.7}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68006] = { -- Sha-Touched Footman
+            [npcKeys.spawns] = {
+                [zoneIDs.SHRINE_OF_SEVEN_STARS] = {{38.71,88.73},{42.6,79.26},{30.87,56.6},{44.13,64.53},{40.24,56.38},{36.98,42.47},{41,37.89},{43.29,25.61},{52.13,44.42},{54.05,33.18},{60.79,36.27},{75.4,43.15},{72.78,35.54},{54.33,58.2},{60.3,58.99}},
+                [zoneIDs.SHRINE_OF_SEVEN_STARS_TOP_FLOOR] = {{52.68,31.27},{61.96,17.1},{55.87,23.36},{58.09,32.58},{43.04,44.17},{38.85,52.2},{34.27,49.99},{42.19,60},{38.95,70.11},{44.74,70.32},{42.99,83.52},{47.12,86.91},{53.1,81.91},{55.64,73.18},{68.28,66.01},{77.21,52.59}},
+                [zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{85.94,61.22},{87.94,60.84},{89.03,61.96},{88.17,63.05},{84.03,65.93},{84.89,64.69},{85.53,65.96}},
+            },
+            [npcKeys.zoneID] = zoneIDs.SHRINE_OF_SEVEN_STARS,
+        },
+        [68023] = { -- Vol'jin
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{71.63,93.2}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68025] = { -- Thrall
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {
+                [zoneIDs.VALLEY_OF_TRIALS] = {{44.62,66.74,phases.THRALL_VALLEY_OF_TRIALS}},
+                [zoneIDs.ECHO_ISLES] = {
+                    {38.4,46.47,phases.THRALL_ECHO_ISLES_1},
+                    {58.59,62.03,phases.THRALL_ECHO_ISLES_2},
+                },
+            },
+            [npcKeys.zoneID] = zoneIDs.VALLEY_OF_TRIALS,
+        },
+        [68026] = { -- Summit Sprite
+            [npcKeys.name] = "Summit Sprite",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{76,90.2},{76.8,90.2},{76.8,90.6},{77.2,92.2},{77.2,93},{77.2,94.4},{77.4,89.4},{77.4,94.8},{77.6,91.4},{77.6,91.6},{77.6,94.8}},[zoneIDs.THE_JADE_FOREST] = {{21.4,38.6},{21.6,38.6},{21.6,41.8},{21.8,41},{22.4,44},{22.6,42.8}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68027] = { -- Sinister Needle
+            [npcKeys.name] = "Sinister Needle",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{76,90.2},{76.8,90.2},{77.2,92.2},{77.2,93},{77.2,94.4},{77.4,89.4},{77.4,94.8},{77.6,91.4},{77.6,91.6},{77.6,94.8}},[zoneIDs.THE_JADE_FOREST] = {{21.4,38.6},{21.6,38.6},{21.8,41},{22,41.6},{22.4,44},{22.6,42.8}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68047] = { -- Lieutenant Corwin
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{45.01,18.29}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68048] = { -- Gul'tar the Subjugator
+            [npcKeys.spawns] = {[zoneIDs.ECHO_ISLES] = {{61.87,66.24}}},
+            [npcKeys.zoneID] = zoneIDs.ECHO_ISLES,
+        },
+        [68049] = { -- Arcanist Rathaella
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{61.87,66.24}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68072] = { -- Kor'kron Bodyguard
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{8.67,64.45}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68076] = { -- Cenarion Enclave Credit
+            [npcKeys.spawns] = {[zoneIDs.DARNASSUS] = {{38.48,33.25}}},
+            [npcKeys.zoneID] = zoneIDs.DARNASSUS,
+        },
+        [68077] = { -- Fanlyr Silverthorn
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.TELDRASSIL] = {{40.06,50.44}}},
+            [npcKeys.zoneID] = zoneIDs.TELDRASSIL,
+        },
+        [68084] = { -- Lor'themar Theron
+            [npcKeys.name] = "Lor'themar Theron",
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.SILVERMOON_CITY] = {{91.12,37.51}}},
+            [npcKeys.zoneID] = zoneIDs.SILVERMOON_CITY,
+            [npcKeys.friendlyToFaction] = "H",
+            [npcKeys.questEnds] = {32330},
+        },
+        [68085] = { -- Grand Magister Rommath
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.SILVERMOON_CITY] = {{92.32,37.14}}},
+            [npcKeys.zoneID] = zoneIDs.SILVERMOON_CITY,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68086] = { -- Archmage Aethas Sunreaver
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.SILVERMOON_CITY] = {{92.25,37.82}}},
+            [npcKeys.zoneID] = zoneIDs.SILVERMOON_CITY,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68106] = { -- Anduin Wrynn
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{26.78,39.01}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68108] = { -- Lady Jaina Proudmoore
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{26.78,39.01}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68117] = { -- Untamed Ambertail
+            [npcKeys.name] = "Untamed Ambertail",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DREAD_WASTES] = {{65.92,71.86}}},
+            [npcKeys.zoneID] = zoneIDs.DREAD_WASTES,
+        },
+        [68128] = { -- Sam the Wise
+            [npcKeys.spawns] = {[zoneIDs.THE_JADE_FOREST] = {{48.87,50.48}}},
+        },
+        [68130] = { -- The Monkey King
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{70.16,45.64}}},
+        },
+        [68137] = { -- Akama
+            [npcKeys.name] = "Akama",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{45.2,49.4}},
+            },
+        },
+        [68150] = { -- Anduin Wrynn
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{48.87,50.48}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68166] = { -- Sully "The Pickle" McLeary
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{16.76,78.6}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68175] = { -- Unbound Bonemender
+            [npcKeys.name] = "Unbound Bonemender",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{22.4,63.4},{22.4,63.6},{22.6,63.8},{23,62.8},{23.8,60.8},{25.4,66.2},{25.6,66},{25.8,58.8},{26.4,60.8},{27.2,58.8},{27.4,60.6},{27.6,60},{28,41.8},{28.2,43.4},{28.4,43.6},{28.6,44},{32.4,40}},
+            },
+        },
+        [68176] = { -- Unbound Centurion
+            [npcKeys.name] = "Unbound Centurion",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{26.8,17.6},{27.6,17.8},{27.6,19.4},{27.8,17.4},{28.8,18.2},{29.8,17},{39.4,19.8},{40,41.2},{40.2,21.2},{40.6,41},{40.8,42.2},{41.4,38.8},{41.6,22.6},{42,22.2},{43.2,22.6},{43.6,22.2},{43.6,22.8},{43.8,66.8},{44,21.2},{44.4,13.2},{45.2,19.6},{45.4,21},{58,34.8},{58.6,35.8},{59.4,34.4},{59.4,34.8},{59.6,34.2},{59.8,35}},
+            },
+        },
+        [68182] = { -- Seraphine of the Winter
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{16.71,78.54}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68204] = { -- Unbound Rogue
+            [npcKeys.name] = "Unbound Rogue",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{25,15.4},{25,15.6},{26.4,16.8},{28.4,17.2},{33.2,17.6},{34.2,17.2},{34.4,17.6},{34.6,17.2},{36,17.4},{36.2,12.4},{36.2,19.4},{36.2,22.2},{36.4,12.8},{36.6,13.2},{36.8,11.8},{36.8,18.8},{37,15},{37.4,21.6},{41.6,10.2},{42.2,11.6},{42.6,11.8},{42.8,11.4},{44,12},{44.6,21.4},{46.2,21.8},{46.8,21.4},{47.2,21.6}},
+            },
+        },
+        [68205] = { -- Unbound Succubus
+            [npcKeys.name] = "Unbound Succubus",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{23,66.4},{23.4,62.8},{24.2,58.2},{24.4,58.6},{25,58.2},{25,61.8},{25.2,64.8},{25.4,36.6},{26,56.8},{27,57.4},{28,66.6},{29.4,65.4},{37.4,39.8},{38.2,38.4},{39,40.4},{39.6,39.8},{47.2,39.6},{53,38.4},{55.2,32.6},{55.4,42.6},{56.2,33.6},{62.6,32},{63.8,41.8},{64.8,31.8},{71,33.6},{72,42.2}},
+            },
+        },
+        [68206] = { -- Unbound Shivarra
+            [npcKeys.name] = "Unbound Shivarra",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{45.2,39},{45.4,40.4},{45.6,39.4},{45.6,41},{46.8,39.6},{64,37},{64.4,36},{64.4,39.4},{64.8,39.2},{65.4,36.6},{66.8,37.8},{72.4,35.2},{72.8,35}},
+            },
+        },
+        [68223] = { -- Garrosh Hellscream
+            [npcKeys.name] = "Garrosh Hellscream",
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.95,31.99}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+            [npcKeys.friendlyToFaction] = "H",
+            [npcKeys.questEnds] = {32399},
+        },
+        [68225] = { -- Ishi
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.82,31.92}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68242] = { -- King Varian Wrynn
+            [npcKeys.name] = "King Varian Wrynn",
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.SHRINE_OF_SEVEN_STARS_TOP_FLOOR] = {{67.4,43.33}}},
+            [npcKeys.zoneID] = zoneIDs.SHRINE_OF_SEVEN_STARS_TOP_FLOOR,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32316},
+        },
+        [68259] = { -- Concentrated Sha
+            [npcKeys.spawns] = {[zoneIDs.SILVERMOON_CITY] = {{92.6,37.59}}},
+        },
+        [68274] = { -- Kaelis Sunsoar
+            [npcKeys.spawns] = {[zoneIDs.RUINS_OF_OGUDEI_RELIQUARY_INCURSION] = {{35.27,42.12}}},
+            [npcKeys.zoneID] = zoneIDs.RUINS_OF_OGUDEI_RELIQUARY_INCURSION,
+        },
+        [68275] = { -- Hilda Hornswaggle
+            [npcKeys.spawns] = {[zoneIDs.RUINS_OF_OGUDEI_ALLIANCE_EXCAVATION] = {{30.11,27.48}}},
+            [npcKeys.zoneID] = zoneIDs.RUINS_OF_OGUDEI_ALLIANCE_EXCAVATION,
+        },
+        [68284] = { -- Sha-Touched Grunt
+            [npcKeys.spawns] = {
+                [zoneIDs.SHRINE_OF_TWO_MOONS] = {{73.88,26.03},{67.71,34.87},{75.11,52.9},{60.45,45.52},{64.58,64.36},{60.27,73.35},{46.86,84.18},{39.61,54.69},{38.04,70.31},{31.94,72.38},{26.06,58.2},{26.1,35.37},{49.55,40.13}},
+                [zoneIDs.SHRINE_OF_TWO_MOONS_TOP_FLOOR] = {{41.56,82.34},{29.25,84.72},{30.02,77.61},{25.28,67.01},{29.23,40.5},{24.9,29.82},{33.07,31.25},{41.94,51.76},{60.94,69.26},{75.25,74.28},{68.51,65.34},{54.22,23.74},{66.53,20.98}},
+                [zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{58.9,19.79},{60.08,21.9},{62.16,23.77},{61.84,22.01},{62.64,18.95},{64.25,18.66}},
+            },
+            [npcKeys.zoneID] = zoneIDs.SHRINE_OF_TWO_MOONS,
+        },
+        [68287] = { -- Baine Bloodhoof
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {
+                [zoneIDs.SHRINE_OF_TWO_MOONS_TOP_FLOOR] = {{68.67,43.8,phases.BAINE_IN_SHRINE}},
+                [zoneIDs.KUN_LAI_SUMMIT] = {{60.34,55.14,phases.BAINE_AT_GARROSHAR_ADVANCE}},
+            },
+            [npcKeys.zoneID] = zoneIDs.SHRINE_OF_TWO_MOONS_TOP_FLOOR,
+        },
+        [68289] = { -- Xi'ri
+            [npcKeys.name] = "Xi'ri",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 0,
+        },
+        [68310] = { -- Lion's Landing Guard Captain
+            [npcKeys.name] = "Lion's Landing Guard Captain",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6134,
+            [npcKeys.spawns] = {
+                [6134] = {{32,21.6},{39,16},{42.8,14.6},{50.4,14.8},{53.4,20},{55.2,27.6},{56,31},{56.4,30.4},{56.8,32.4},{58,37.6},{58.2,43.4},{62.6,56.8},{63.4,58.4},{63.4,64.2},{63.6,49.4}},
+                [6609] = {{80.2,16.6},{80.2,17.6},{80.4,16},{81.4,16.2},{81.6,16.4},{81.8,17.4},{82,18.6},{82.2,17.6}},
+            },
+            [npcKeys.friendlyToFaction] = "A",
         },
         [68311] = { -- Scout Lynna
             [npcKeys.name] = "Scout Lynna",
@@ -4072,14 +4696,164 @@ function MopNpcFixes.Load()
             [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
             [npcKeys.friendlyToFaction] = "H",
         },
+        [68337] = { -- Ishi
+            [npcKeys.spawns] = {
+                [zoneIDs.KUN_LAI_SUMMIT] = {{32.88,26.35,phases.ISHI_AT_RUINS_OF_KORUNE}},
+                [zoneIDs.CRYPT_OF_KORUNE] = {{61.84,25.6,phases.ISHI_IN_CRYPT}},
+            },
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68342] = { -- Kor'kron Soulbreaker
+            [npcKeys.spawns] = {[zoneIDs.ECHO_ISLES] = {{38.51,46.46}}},
+            [npcKeys.zoneID] = zoneIDs.ECHO_ISLES,
+        },
+        [68357] = { -- Shan Kien
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{60.4,55.11}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68362] = { -- Kill Credit: Memory Wine - Drink
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{60.4,55.11}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68367] = { -- Kor'kron Reaver
+            [npcKeys.name] = "Kor'kron Reaver",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{59.8,56.4},{59.8,56.8},{61.4,56},{61.4,57.4},{61.4,57.6},{61.6,57.4},{61.6,57.6}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68368] = { -- Kor'kron Scout
+            [npcKeys.name] = "Kor'kron Scout",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{60.2,57.2},{61,55.4},{61.4,55.6},{61.6,55.4},{61.6,55.6},{61.6,58.6},{61.8,57.8}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68369] = { -- Kor'kron Honor Guard
+            [npcKeys.name] = "Kor'kron Honor Guard",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{60.2,57.2},{60.4,56},{60.4,57.6},{60.8,56.2},{61,55.4},{61,57.8},{61.4,57.4},{61.6,56.2},{61.6,57.4},{61.6,58.6},{61.8,57.8}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68370] = { -- Lor'themar Theron
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{53.83,49.24}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68375] = { -- Agent Connelly
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{65.11,60.78}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
         [68399] = { -- 7th Legion Champion
             [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{85.28,28.68}}},
             [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
         },
-        [68430] = { -- Arcanis Mechanica
-            [npcKeys.spawns] = {[zoneIDs.SILVERMOON_CITY] = {{86.4,31.8}}},
+        [68413] = { -- Shaggy Longhorn
+            [npcKeys.name] = "Shaggy Longhorn",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.56,83.97},{58.58,83.91},{58.62,83.81}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
         },
-        [68558] = {
+        [68417] = { -- Cousin Goottooth
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{59.2,84.26}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68430] = { -- Arcanis Mechanica
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.SILVERMOON_CITY] = {{86.61,32.65}}},
+        },
+        [68472] = { -- Sarannha Skyglaive
+            [npcKeys.spawns] = {[zoneIDs.CRYPT_OF_KORUNE] = {{60.33,23.52}}},
+            [npcKeys.zoneID] = zoneIDs.CRYPT_OF_KORUNE,
+        },
+        [68473] = { -- Legacy of Korune
+            [npcKeys.name] = "Legacy of Korune",
+            [npcKeys.minLevel] = 1,
+            [npcKeys.maxLevel] = 1,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{56.93,47.75}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68504] = { -- Dreadweaver Avartu
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.98,25.98}}},
+        },
+        [68526] = { -- Barkeep Townsley
+            [npcKeys.spawns] = {[zoneIDs.BIZMOS_BRAWLPUB] = {{69.98,47.1},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.BIZMOS_BRAWLPUB,
+        },
+        [68531] = { -- Professor Kilt
+            [npcKeys.name] = "Professor Kilt",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.BIZMOS_BRAWLPUB] = {{23.82,81.96},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.BIZMOS_BRAWLPUB,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32426},
+        },
+        [68537] = { -- Keith "The Party" Westin
+            [npcKeys.name] = "Keith \"The Party\" Westin",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.spawns] = {[zoneIDs.BIZMOS_BRAWLPUB] = {{64.55,22.69},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.BIZMOS_BRAWLPUB,
+        },
+        [68538] = { -- The Monkey King
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{88.88,31.74}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68539] = { -- Tasha Windpaw
+            [npcKeys.name] = "Tasha Windpaw",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.spawns] = {[zoneIDs.BIZMOS_BRAWLPUB] = {{67.42,59.68},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.BIZMOS_BRAWLPUB,
+        },
+        [68540] = { -- Twix Gearspark
+            [npcKeys.name] = "Twix Gearspark",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.spawns] = {[zoneIDs.BIZMOS_BRAWLPUB] = {{49.64,34.79},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.BIZMOS_BRAWLPUB,
+        },
+        [68544] = { -- The Monkey King
+            [npcKeys.name] = "The Monkey King",
+            [npcKeys.minLevel] = 99,
+            [npcKeys.maxLevel] = 99,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{43.46,86.51}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32336},
+        },
+        [68545] = { -- Chief Ingoo Ingoo XVII
+            [npcKeys.name] = "Chief Ingoo Ingoo XVII",
+            [npcKeys.subName] = "Rod-Haver",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{43.56,86.05}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68554] = { -- Royal Finder
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.VALLEY_OF_THE_FOUR_WINDS] = {{23.09,30.64}}},
+            [npcKeys.zoneID] = zoneIDs.VALLEY_OF_THE_FOUR_WINDS,
+        },
+        [68558] = { -- Gorespine
             [npcKeys.name] = "Gorespine",
             [npcKeys.minLevel] = 25,
             [npcKeys.maxLevel] = 25,
@@ -4089,7 +4863,7 @@ function MopNpcFixes.Load()
             [npcKeys.questStarts] = nil,
             [npcKeys.questEnds] = nil,
         },
-        [68561] = {
+        [68561] = { -- Lucky Yi
             [npcKeys.name] = "Lucky Yi",
             [npcKeys.minLevel] = 25,
             [npcKeys.maxLevel] = 25,
@@ -4099,7 +4873,7 @@ function MopNpcFixes.Load()
             [npcKeys.questStarts] = nil,
             [npcKeys.questEnds] = nil,
         },
-        [68564] = {
+        [68564] = { -- Dos-Ryga
             [npcKeys.name] = "Dos-Ryga",
             [npcKeys.minLevel] = 25,
             [npcKeys.maxLevel] = 25,
@@ -4109,7 +4883,7 @@ function MopNpcFixes.Load()
             [npcKeys.questStarts] = nil,
             [npcKeys.questEnds] = nil,
         },
-        [68565] = {
+        [68565] = { -- Nitun
             [npcKeys.name] = "Nitun",
             [npcKeys.minLevel] = 25,
             [npcKeys.maxLevel] = 25,
@@ -4119,45 +4893,275 @@ function MopNpcFixes.Load()
             [npcKeys.questStarts] = nil,
             [npcKeys.questEnds] = nil,
         },
-        [68711] = {
+        [68582] = { -- Portal: Domination Point
+            [npcKeys.name] = "Portal: Domination Point",
+            [npcKeys.minLevel] = 1,
+            [npcKeys.maxLevel] = 1,
+            [npcKeys.spawns] = {[zoneIDs.TELDRASSIL] = {{40.01,50.55}}},
+            [npcKeys.zoneID] = zoneIDs.TELDRASSIL,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68586] = { -- Grand Magister Rommath
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {
+                [zoneIDs.DALARAN_LANDFALL_UNDERBELLY] = {
+                    {31.47,50.12,phases.ROMMATH_NEAR_BANK},
+                    {45.62,53.59,phases.ROMMATH_IN_TUNNEL_1},
+                    {54.51,27.96,phases.ROMMATH_IN_TUNNEL_2},
+                    {64.67,48.71,phases.ROMMATH_AT_TUNNEL_RAMP},
+                },
+                [zoneIDs.DALARAN_LANDFALL] = {
+                    {50.59,48.11,phases.ROMMATH_AT_RUNEWEAVER_SQUARE},
+                },
+            },
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL_UNDERBELLY,
+        },
+        [68587] = { -- Sorin Magehand
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL_UNDERBELLY] = {{62.68,13.05}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL_UNDERBELLY,
+        },
+        [68632] = { -- Mage-Commander Zuros
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{29.5,48.39}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68635] = { -- Escape Dalaran Credit
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL_UNDERBELLY] = {{9.69,88.02}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL_UNDERBELLY,
+        },
+        [68636] = { -- Rommath's Portal
+            [npcKeys.name] = "Rommath's Portal",
+            [npcKeys.minLevel] = 1,
+            [npcKeys.maxLevel] = 1,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{29,48.25}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [68651] = { -- Lady Jaina Proudmoore
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {
+                [zoneIDs.DARNASSUS] = {{38.91,32.77,phases.JAINA_IN_DARNASSUS}},
+                [zoneIDs.TELDRASSIL] = {{39.98,50.49,phases.JAINA_IN_TELDRASSIL}},
+            },
+            [npcKeys.zoneID] = zoneIDs.DARNASSUS,
+        },
+        [68687] = { -- Vereesa Windrunner
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{34.26,48.69}}},
+        },
+        [68690] = { -- King Varian Wrynn
+            [npcKeys.name] = "King Varian Wrynn",
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{87.91,33.1}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32423},
+        },
+        [68708] = { -- Stormwind Cleric
+            [npcKeys.name] = "Stormwind Cleric",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 4395,
+            [npcKeys.spawns] = {
+                [4395] = {{43.4,23},{45.6,22.4},{47,23}},
+                [6611] = {{43.2,23.8},{43.4,22.4},{43.4,23},{43.6,22.4},{43.6,23.2},{43.8,23.6},{45.2,21.6},{45.6,21.6},{46,21.4},{46,22.6},{46.4,17.2},{46.4,17.8},{46.4,18.6},{46.4,20.4},{46.4,33.2},{46.6,21.2},{46.6,21.8},{46.6,22.8},{46.8,17.8},{46.8,33.4},{47,17.4},{47,19.4},{47,31.6},{47.4,20.4},{47.6,21.6},{47.6,22.8},{47.6,31},{47.6,31.8},{47.6,33.2},{48.2,18.4},{48.4,19.2},{48.4,20.2},{48.4,21.2},{48.6,21.2},{48.8,33.6},{49,17.2},{49.4,14.2},{49.4,14.6},{49.4,28.6},{49.4,31},{49.4,32},{49.6,13.6},{49.6,30.8},{49.6,32.4},{49.8,13.4},{50.2,33.4},{50.2,33.8},{50.6,34.6},{50.8,33.8},{51,17.8},{51.2,17.4},{51.4,33.4},{52.2,17.4},{52.2,18.2},{52.6,17.8},{53.2,16.2},{53.2,16.8},{53.6,18.2},{53.8,16.2}},
+            },
+        },
+        [68711] = { -- Uda the Beast
             [npcKeys.name] = "Uda the Beast",
-            [npcKeys.minLevel] = 75,
-            [npcKeys.maxLevel] = 75,
-            [npcKeys.zoneID] = zoneIDs.DALARAN,
-            [npcKeys.spawns] = {[zoneIDs.DALARAN] = {{65.61,32.16}}},
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{70.07,34.37}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
             [npcKeys.friendlyToFaction] = "H",
         },
-        [68714] = {
+        [68714] = { -- High Arcanist Savor
             [npcKeys.name] = "High Arcanist Savor",
-            [npcKeys.minLevel] = 75,
-            [npcKeys.maxLevel] = 75,
-            [npcKeys.zoneID] = zoneIDs.DALARAN,
-            [npcKeys.spawns] = {[zoneIDs.DALARAN] = {{58.11,20.59}}},
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{60.35,14.16}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
             [npcKeys.friendlyToFaction] = "H",
         },
-        [68715] = {
+        [68715] = { -- Magister Hathorel
             [npcKeys.name] = "Magister Hathorel",
-            [npcKeys.minLevel] = 80,
-            [npcKeys.maxLevel] = 80,
-            [npcKeys.zoneID] = zoneIDs.DALARAN,
-            [npcKeys.spawns] = {[zoneIDs.DALARAN] = {{70.05,31.46}}},
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{66.94,35.37}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
             [npcKeys.friendlyToFaction] = "H",
         },
-        [68716] = {
+        [68716] = { -- Magister Surdiel
             [npcKeys.name] = "Magister Surdiel",
-            [npcKeys.minLevel] = 80,
-            [npcKeys.maxLevel] = 80,
-            [npcKeys.zoneID] = zoneIDs.DALARAN,
-            [npcKeys.spawns] = {[zoneIDs.DALARAN] = {{58.46,19.59}}},
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{58.7,27.81}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
             [npcKeys.friendlyToFaction] = "H",
         },
-        [68717] = {
+        [68717] = { -- Magistrix Vesara
             [npcKeys.name] = "Magistrix Vesara",
-            [npcKeys.minLevel] = 80,
-            [npcKeys.maxLevel] = 80,
-            [npcKeys.zoneID] = zoneIDs.DALARAN,
-            [npcKeys.spawns] = {[zoneIDs.DALARAN] = {{64.98,23.02}}},
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{65.79,23.06}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
             [npcKeys.friendlyToFaction] = "H",
+        },
+        [68741] = { -- Fennie Hornswaggle
+            [npcKeys.name] = "Fennie Hornswaggle",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{88.34,34.19}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.friendlyToFaction] = "A",
+        },
+        [68751] = { -- Magister Brasael
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{53.54,15.47}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68752] = { -- Inkmaster Aelon
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{41.57,35.98}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68753] = { -- Gearmage Astalon
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{39.45,24.54}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68754] = { -- Tolyria
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{43.28,26.1}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68755] = { -- Sintharia Cinderweave
+            [npcKeys.spawns] = {[zoneIDs.DALARAN_LANDFALL] = {{36.61,32.53}}},
+            [npcKeys.zoneID] = zoneIDs.DALARAN_LANDFALL,
+        },
+        [68756] = { -- Sunreaver Assassin
+            [npcKeys.name] = "Sunreaver Assassin",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6611,
+            [npcKeys.spawns] = {
+                [6611] = {{32.2,50.8},{37.4,54.2},{37.6,53.8},{38.8,39.2},{38.8,46.2},{39.2,50.4},{39.8,39},{40.6,33.6},{40.6,38.8},{41.4,35.8},{42,38.4},{45.2,26.8},{46.6,29.8},{46.8,48},{47.8,47.8},{50.8,31.6},{52,33.2},{52.6,33.2},{55.8,25.6},{57.4,39.2},{58.8,19.8},{59.4,18.6},{59.8,17.8},{60.2,17.2},{63.4,15.6}},
+            },
+        },
+        [68757] = { -- Sunreaver Pyromancer
+            [npcKeys.name] = "Sunreaver Pyromancer",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6611,
+            [npcKeys.spawns] = {
+                [6611] = {{34,54.2},{35.6,56.8},{36.4,32.6},{37.4,53.6},{37.4,61},{38,52.4},{38.4,46.4},{39.4,46.8},{39.6,46.8},{39.6,48},{40,43.8},{40.8,32.2},{42.2,58.2},{42.8,52.2},{45.2,26.8},{45.4,28.4},{45.6,28.4},{46,29.4},{47,28.6},{47,44.2},{50,41.8},{50.2,61.6},{51.4,27.4},{51.4,27.6},{51.8,29},{52,28.4},{52.6,30.8},{53,30.4},{54,36.2},{55.6,38},{57.2,37},{57.4,57.6},{57.8,21.8},{58,21.2},{59,19.2},{59.4,18.4},{59.6,18},{60,17.4},{60.4,16.4},{60.8,15.8},{61.4,14.8},{63,11.8}},
+            },
+        },
+        [68758] = { -- Sunreaver Frosthand
+            [npcKeys.name] = "Sunreaver Frosthand",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6611,
+            [npcKeys.spawns] = {
+                [6611] = {{37.2,53.4},{37.2,60.8},{37.4,53.8},{37.6,53.8},{39,47.8},{40,46.8},{40.6,33.8},{45.2,26.8},{46.2,29.4},{51.4,27.6},{51.8,28.2},{52.4,29.2},{52.8,34},{53.2,30.6},{56.8,37},{57.2,36.4},{57.4,56.8},{59.4,18.6},{59.6,18.2},{60.2,17},{61,12.6},{61.2,15.6}},
+            },
+        },
+        [68760] = { -- Sunreaver Summoner
+            [npcKeys.name] = "Sunreaver Summoner",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6611,
+            [npcKeys.spawns] = {
+                [6611] = {{54.4,37.4},{54.4,37.8},{54.8,37.6},{55,37.2},{55,38.6},{55.4,36.2},{55.6,37.6},{55.8,36.4},{55.8,37.4},{56.4,35.2},{56.8,34.4},{56.8,34.6},{58.4,27.4},{58.4,27.6},{58.4,28.6},{58.6,27.4},{58.6,27.8},{58.6,28.8},{59.2,23},{60,14.8},{60,21.4},{60.4,22.2},{60.6,32.4},{60.6,32.6},{61,29},{61.2,29.8},{61.6,28.6},{61.8,28.4},{62.2,18.4},{62.4,31.8},{62.4,32.6},{62.4,34.6},{62.6,33.2},{62.8,31.4},{62.8,31.6},{66.8,33.6},{67,32.8},{67.4,36.2},{67.6,30.6},{67.8,35.6},{68,30},{68,33.6},{68.2,34.8},{68.6,34.2},{69,34.6},{70.2,39},{70.8,33.2},{71.2,34},{71.2,34.8}},
+            },
+        },
+        [68761] = { -- Sunreaver Captain
+            [npcKeys.name] = "Sunreaver Captain",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6611,
+            [npcKeys.spawns] = {
+                [6611] = {{58.2,22.6},{58.2,24},{58.2,25},{59,20.6},{59.6,21},{60.2,21.6},{60.4,15.2},{60.4,17.6},{60.8,17.2},{60.8,22.2},{61.4,33},{62.2,32.4},{62.4,27.4},{62.4,33.2},{62.4,34.4},{62.8,26.6},{63,32.4},{63,32.8},{63.2,26.2},{63.6,26},{63.8,25.4},{63.8,32.8},{64.4,32.4}},
+            },
+        },
+        [68815] = { -- Korune Spellweaver
+            [npcKeys.name] = "Korune Spellweaver",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.12,70.91}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68907] = { -- Varatus the Conqueror
+            [npcKeys.name] = "Varatus the Conqueror",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{63.92,45.13}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68908] = { -- Amber Kearnen
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{89.79,32.43}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+        },
+        [68913] = { -- Mogu Statue
+            [npcKeys.name] = "Mogu Statue",
+            [npcKeys.minLevel] = 1,
+            [npcKeys.maxLevel] = 1,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{58.08,84.56},{58.22,84.94},{58.35,84.05}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68928] = { -- Kill Credit: Use the Alliance Flare Gun
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.96,31.88}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68936] = { -- Ishi
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.82,31.92}}},
+        },
+        [68939] = { -- Anduin Wrynn
+            [npcKeys.minLevel] = 15,
+            [npcKeys.maxLevel] = 15,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{56.37,34.31}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [68952] = { -- Bizmo's Brawlpub Entrance
+            [npcKeys.spawns] = {[zoneIDs.DEEPRUN_TRAM] = {{52.15,47.69},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.DEEPRUN_TRAM,
+        },
+        [68962] = { -- Trail Thieves Kill Credit
+            [npcKeys.spawns] = {[zoneIDs.TELDRASSIL] = {{39.98,50.6}}},
+            [npcKeys.zoneID] = zoneIDs.TELDRASSIL,
+        },
+        [68987] = { -- Anduin Wrynn
+            [npcKeys.minLevel] = 15,
+            [npcKeys.maxLevel] = 15,
+            [npcKeys.spawns] = {[zoneIDs.KUN_LAI_SUMMIT] = {{55.96,31.88}}},
+            [npcKeys.zoneID] = zoneIDs.KUN_LAI_SUMMIT,
+        },
+        [69026] = { -- King Varian Wrynn
+            [npcKeys.name] = "King Varian Wrynn",
+            [npcKeys.minLevel] = 99,
+            [npcKeys.maxLevel] = 99,
+            [npcKeys.zoneID] = zoneIDs.A_LITTLE_PATIENCE,
+            [npcKeys.spawns] = {[zoneIDs.A_LITTLE_PATIENCE] = {{41.89,15.39}}},
+            [npcKeys.friendlyToFaction] = "AH",
+            [npcKeys.questEnds] = {32248},
+        },
+        [69029] = { -- 7th Legion Paratrooper
+            [npcKeys.name] = "7th Legion Paratrooper",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 6134,
+            [npcKeys.spawns] = {
+                [6134] = {{23.2,57.2},{23.2,57.6},{24,53.4},{24,53.8},{24,56},{24.2,56.6},{24.6,56.8},{24.8,54.6},{24.8,56.4},{25,54.4}},
+            },
+            [npcKeys.friendlyToFaction] = "A",
+        },
+        [69090] = { -- Admiral Taylor
+            [npcKeys.name] = "Admiral Taylor",
+            [npcKeys.minLevel] = 90,
+            [npcKeys.maxLevel] = 90,
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{87.72,33.07}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.friendlyToFaction] = "A",
+            [npcKeys.questEnds] = {32455},
         },
         [69161] = { -- Oondasta
             [npcKeys.zoneID] = zoneIDs.ISLE_OF_GIANTS,
@@ -4170,6 +5174,23 @@ function MopNpcFixes.Load()
         [69360] = { -- Bozzle Blastinfuse
             [npcKeys.zoneID] = zoneIDs.ISLE_OF_GIANTS,
             [npcKeys.spawns] = {[zoneIDs.ISLE_OF_GIANTS] = {{51.8,75.4},{51.8,75.6}}},
+        },
+        [69617] = { -- Lor'themar Theron
+            [npcKeys.name] = "Lor'themar Theron",
+            [npcKeys.minLevel] = 99,
+            [npcKeys.maxLevel] = 99,
+            [npcKeys.zoneID] = 6507,
+            [npcKeys.spawns] = {
+                [6507] = {{56,39.2}},
+                [6677] = {{56,39.2}},
+            },
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [69782] = { -- Wrathion
+            [npcKeys.name] = "Wrathion",
+            [npcKeys.spawns] = {[zoneIDs.THE_VEILED_STAIR] = {{54.43,72.58}}},
+            [npcKeys.zoneID] = zoneIDs.THE_VEILED_STAIR,
+            [npcKeys.friendlyToFaction] = "AH",
         },
         [69925] = { -- Zandalari Dinomancer
             [npcKeys.zoneID] = zoneIDs.ISLE_OF_GIANTS,
@@ -4297,6 +5318,47 @@ function MopNpcFixes.Load()
                 [zoneIDs.ISLE_OF_GIANTS] = {{67,75.2},{69.6,71.4},{69.8,71.6}}},
                 [zoneIDs.ISLE_OF_THUNDER] = {{50.4,42.8},{50.8,43.4},{51,43.6}},
         },
+        [70100] = { -- Wrathion
+            [npcKeys.name] = "Wrathion",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 6677,
+            [npcKeys.spawns] = {
+                [6677] = {{57,33.6},{60,28.4}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+        },
+        [70166] = { -- Jubeka Shadowbreaker
+            [npcKeys.name] = "Jubeka Shadowbreaker",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6613,
+            [npcKeys.spawns] = {
+                [6613] = {{50.6,72.6}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+            [npcKeys.questEnds] = {32325},
+        },
+        [70270] = { -- Jubeka Shadowbreaker
+            [npcKeys.name] = "Jubeka Shadowbreaker",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 3520,
+            [npcKeys.spawns] = {
+                [3520] = {{42.6,43.8}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+        },
+        [70315] = { -- Yalia Sagewhisper
+            [npcKeys.name] = "Yalia Sagewhisper",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 6507,
+            [npcKeys.spawns] = {
+                [6507] = {{51.4,46}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+        },
         [70414] = { -- Skumblade Pillager
             [npcKeys.name] = "Skumblade Pillager",
             -- [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{}}}, Unknown location, not part of quest causing error
@@ -4306,6 +5368,45 @@ function MopNpcFixes.Load()
             [npcKeys.zoneID] = zoneIDs.ISLE_OF_GIANTS,
             [npcKeys.spawns] = {[zoneIDs.ISLE_OF_GIANTS] = {{28.8,67.4},{29,67.8}}},
         },
+        [70438] = { -- Wrathion
+            [npcKeys.name] = "Wrathion",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 6507,
+            [npcKeys.spawns] = {
+                [6507] = {{56,30}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+        },
+        [70476] = { -- Wrathion
+            [npcKeys.name] = "Wrathion",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 6006,
+            [npcKeys.spawns] = {
+                [6006] = {{75.2,76.4}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+        },
+        [70980] = { -- Seer Hao Pham Roo
+            [npcKeys.name] = "Seer Hao Pham Roo",
+            [npcKeys.minLevel] = 35,
+            [npcKeys.maxLevel] = 35,
+            [npcKeys.zoneID] = 5841,
+            [npcKeys.spawns] = {
+                [5841] = {{43.6,51}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+            [npcKeys.questStarts] = {32816},
+            [npcKeys.questEnds] = {32816},
+        },
+        [71027] = { -- Amber Kearnen
+            [npcKeys.name] = "Amber Kearnen",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 0,
+            [npcKeys.friendlyToFaction] = "A",
+        },
         [71095] = { -- Reflection of Lei Shi
             [npcKeys.spawns] = {[zoneIDs.TERRACE_OF_ENDLESS_SPRING] = {{39.04,48.71},{58.88,48.71},{-1,-1}}},
             [npcKeys.zoneID] = zoneIDs.TERRACE_OF_ENDLESS_SPRING,
@@ -4314,6 +5415,33 @@ function MopNpcFixes.Load()
             [npcKeys.zoneID] = zoneIDs.TIMELESS_ISLE,
             [npcKeys.spawns] = {[zoneIDs.TIMELESS_ISLE] = {{26.4,52.4},{26.6,52.2},{28.4,50.4},{29.4,52.4},{29.4,52.6},{29.4,60.4},{29.4,67.2},{29.6,52.4},{29.6,52.6},{29.6,60.4},{29.6,67.2},{29.8,34.8},{29.8,60.6},{30,34.2},{30.4,39.2},{30.4,66.2},{30.6,38.8},{30.6,41.4},{30.6,41.6},{30.6,62.2},{31.2,50},{31.4,49},{31.4,64.8},{31.4,78.4},{31.4,78.8},{31.6,50.2},{31.6,51.2},{31.6,60},{31.6,64.8},{31.6,78.8},{31.6,79.8},{32,52},{32,61.4},{32.4,52.8},{32.4,70.6},{32.6,52.4},{32.6,52.8},{32.8,69.2},{33,65.8},{33.2,51.4},{33.2,80.2},{33.6,51.8},{33.6,66.4},{33.6,66.6},{33.6,79.6},{34,81.4},{34,81.6},{34.8,82.2},{35.4,38.2},{35.4,38.8},{35.8,38.2},{35.8,38.8},{35.8,82.6},{36,82.2},{36.4,81},{36.6,83.4},{37.4,38.8},{37.6,39},{39,38},{39,41.2},{39.2,44.8},{39.4,44},{39.6,41.6},{40,41},{40.4,81.4},{40.6,80},{40.8,81.2},{41.2,69.4},{41.2,69.6},{41.6,81.2},{41.8,80.2},{42.2,69.8},{42.4,44.8},{42.4,65.4},{42.4,68.6},{42.6,44.4},{42.6,44.8},{42.6,67.2},{43,68},{43,68.6},{43,69.6},{43.2,66.2},{43.6,67.4},{44.2,61.4},{44.2,61.6},{44.4,55.4},{44.4,55.6},{44.4,65.4},{44.6,54.8},{44.8,53.4},{44.8,53.6},{44.8,62.2},{44.8,62.6},{45,56.2},{45.2,52.4},{45.2,56.8}}},
         },
+        [71148] = { -- Vol'jin
+            [npcKeys.name] = "Vol'jin",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 0,
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [71333] = { -- Ki'ta Arrowtusk
+            [npcKeys.name] = "Ki'ta Arrowtusk",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 14,
+            [npcKeys.spawns] = {
+                [14] = {{49.8,40},{55,73.2}},
+            },
+            [npcKeys.friendlyToFaction] = "H",
+        },
+        [71426] = { -- Wrathion
+            [npcKeys.name] = "Wrathion",
+            [npcKeys.minLevel] = 0,
+            [npcKeys.maxLevel] = 0,
+            [npcKeys.zoneID] = 6006,
+            [npcKeys.spawns] = {
+                [6006] = {{73.2,79.4}},
+            },
+            [npcKeys.friendlyToFaction] = "AH",
+        },
         [71920] = { -- Cursed Hozen Swabby
             [npcKeys.zoneID] = zoneIDs.TIMELESS_ISLE,
             [npcKeys.spawns] = {[zoneIDs.TIMELESS_ISLE] = {{38,90.8},{38.4,93.2},{39,93.2},{39.2,91.4},{39.2,91.6},{39.8,93.6},{40,93}}},
@@ -4321,6 +5449,14 @@ function MopNpcFixes.Load()
         [71986] = { -- Cove Shark
             [npcKeys.zoneID] = zoneIDs.TIMELESS_ISLE,
             [npcKeys.spawns] = {[zoneIDs.TIMELESS_ISLE] = {{16.4,57},{16.4,57.8},{16.4,60.2},{16.8,57.4},{17,56.4},{17,58.6},{17,60.6},{17.2,53},{17.2,58.2},{17.4,60.4},{17.6,52.8},{17.6,57},{17.6,58},{17.6,60.2},{18.4,59},{18.4,63.2},{18.6,54.6},{18.6,62},{18.8,55.6},{19.2,52.2},{19.2,58},{19.4,53},{19.4,53.6},{19.4,58.8},{19.4,60.2},{19.6,52.4},{19.6,53.2},{19.6,53.6},{19.6,60.4},{19.8,55.4},{19.8,59},{19.8,61.6},{19.8,65.6},{20,64.8},{20.2,56.8},{20.2,61.4},{20.2,63.8},{20.4,56.4},{20.6,56.6},{20.6,64.4},{20.8,56.2},{20.8,58.6},{21,60.2},{21.2,58.4},{21.4,65.6},{21.6,58.4},{21.6,59.4},{38.2,91.4},{38.2,92.2},{38.6,90.8},{38.6,92},{38.6,94.4},{39,92.8},{39.6,94},{39.8,92},{40.4,92.6},{41,88.8},{41.2,92.8},{41.8,89.4},{44.6,88.6}}},
+        },
+        [71992] = { -- Moonfang
+            [npcKeys.name] = "Moonfang",
+            [npcKeys.subName] = "Darkmoon Den Mother",
+            [npcKeys.minLevel] = 93,
+            [npcKeys.maxLevel] = 93,
+            [npcKeys.spawns] = {[zoneIDs.DARKMOON_FAIRE_ISLAND] = {{40.4,46.6},{-1,-1}}},
+            [npcKeys.zoneID] = zoneIDs.DARKMOON_FAIRE_ISLAND,
         },
         [72095] = { -- Fishgorged Crane
             [npcKeys.zoneID] = zoneIDs.TIMELESS_ISLE,
@@ -4672,6 +5808,11 @@ function MopNpcFixes:LoadFactionFixes()
         [65716] = { -- Mishi
             [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{62.02,24.15}}},
         },
+        [67438] = { -- Krasari Elder
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{12.64,62.37}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32168},
+        },
     }
 
     local npcFixesAlliance = {
@@ -4680,6 +5821,11 @@ function MopNpcFixes:LoadFactionFixes()
         },
         [65716] = { -- Mishi
             [npcKeys.spawns] = {[zoneIDs.VALE_OF_ETERNAL_BLOSSOMS] = {{84.93,59.95}}},
+        },
+        [67438] = { -- Krasari Elder
+            [npcKeys.spawns] = {[zoneIDs.KRASARANG_WILDS] = {{13.94,41.19}}},
+            [npcKeys.zoneID] = zoneIDs.KRASARANG_WILDS,
+            [npcKeys.questStarts] = {32185},
         },
     }
 

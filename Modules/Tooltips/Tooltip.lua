@@ -77,6 +77,12 @@ function QuestieTooltips:RegisterQuestStartTooltip(questId, name, starterId, key
         name = name,
         starterId = starterId,
     };
+    print("QUESTIE DEBUG:",
+    "questId=", tostring(questId),
+    "name=", tostring(name),
+    "starterId=", tostring(starterId),
+    "key=", tostring(key),
+    "tooltip=", tostring(tooltip))
     QuestieTooltips.lookupByKey[key][tostring(questId) .. " " .. name .. " " .. starterId] = tooltip
     tinsert(QuestieTooltips.lookupKeysByQuestId[questId], key)
 end
